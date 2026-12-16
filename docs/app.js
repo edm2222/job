@@ -1,11 +1,11 @@
 /* Germany & Switzerland Physician Job Market Tracker — Frontend */
 
-const CORAL = "#E56743", CLAY = "#D07B55", SAGE = "#6FA37F",
-      SLATE = "#6B6558", LINE = "#EDE4D3", DEEP = "#AC4123",
-      AMBER = "#E3A23F", TEAL = "#4E9FA5", PLUM = "#9C6B9E",
-      STEEL = "#5C87A8", MOSS = "#5F977F", SAND = "#CBA55F",
-      ROSE = "#BE5B7E", INDIGO = "#6A6DB0", OLIVE = "#93A04B",
-      OCEAN = "#3E7E96", STONE = "#8A857C", RUST = "#A55A33";
+const CORAL = "#B4232A", CLAY = "#B84A39", SAGE = "#19695B",
+      SLATE = "#506275", LINE = "#D5DFE9", DEEP = "#8C1D24",
+      AMBER = "#9A5B06", TEAL = "#1C7373", PLUM = "#6D4C8A",
+      STEEL = "#1B4D7A", MOSS = "#2B6E5C", SAND = "#8A6D2D",
+      ROSE = "#9E3B62", INDIGO = "#3D4F8F", OLIVE = "#5C6E2E",
+      OCEAN = "#23647E", STONE = "#526477", RUST = "#8C4227";
 
 const CATS = [CORAL, STEEL, SAGE, AMBER, PLUM, TEAL, CLAY, SAND, MOSS, DEEP, ROSE, INDIGO, OLIVE, OCEAN, STONE, RUST];
 
@@ -94,8 +94,8 @@ const slab = k => SIGNAL_LABEL[k] || String(k).replace(/_/g, " ");
 const ROMANDIE_CANTONS = new Set(["GE", "VD", "VS", "NE", "FR", "JU"]);
 const CORDER = ["de", "ch"];
 const CNAME = { de: "Germany", ch: "Switzerland" };
-const CCOL = { de: CORAL, ch: SAGE };
-const LAND_FILL = { de: "#FFFAF7", ch: "#F6FAF7" };
+const CCOL = { de: STEEL, ch: CORAL };
+const LAND_FILL = { de: "#F7FAFD", ch: "#FDF7F7" };
 const CFLAG = {
   de: '<svg class="fl" viewBox="0 0 15 10" aria-hidden="true"><rect width="15" height="10" fill="#262626"/><rect y="3.4" width="15" height="6.6" fill="#CE2029"/><rect y="6.7" width="15" height="3.3" fill="#F0B637"/></svg>',
   ch: '<svg class="fl fl-ch" viewBox="0 0 10 10" aria-hidden="true"><rect width="10" height="10" fill="#D52B1E"/><rect x="4.1" y="2" width="1.8" height="6" fill="#FFFFFF"/><rect x="2" y="4.1" width="6" height="1.8" fill="#FFFFFF"/></svg>',
@@ -121,8 +121,8 @@ function niceRole(r) {
 const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
 const fmt = n => Number(n || 0).toLocaleString("en-US");
 
-Chart.defaults.font.family = '"Inter", system-ui, sans-serif';
-Chart.defaults.color = "#5C5A54";
+Chart.defaults.font.family = '"IBM Plex Sans", system-ui, sans-serif';
+Chart.defaults.color = "#3B4C5E";
 Chart.defaults.borderColor = LINE;
 
 function lambert(lon, lat) {
@@ -188,22 +188,22 @@ function renderOverview() {
   const s = state.summary[0] || {};
   document.getElementById("kpi-when").textContent = m.updated || "-";
   document.getElementById("kpi").innerHTML = `
-    <div class="ovw-cell">
+    <div class="kpi-cell">
       <b>${fmt(m.live_postings)}</b>
-      <span class="lab"><i class="dot" style="background:${CORAL}"></i>Live physician postings</span>
-      <span class="sub2">across Germany &amp; Switzerland</span>
+      <span class="lab"><i class="dot" style="background:${STEEL}"></i>Live physician postings</span>
+      <span class="sub2">Germany &amp; Switzerland</span>
     </div>
-    <div class="ovw-cell">
+    <div class="kpi-cell">
       <b>${fmt(m.employers)}</b>
-      <span class="lab"><i class="dot" style="background:${STEEL}"></i>Hospitals &amp; employers</span>
-      <span class="sub2">${fmt(m.romandie_postings)} postings in French-speaking CH</span>
+      <span class="lab"><i class="dot" style="background:${CORAL}"></i>Hospitals &amp; employers</span>
+      <span class="sub2">${fmt(m.romandie_postings)} in Romandie (FR-CH)</span>
     </div>
-    <div class="ovw-cell">
+    <div class="kpi-cell">
       <b>${m.median_age_days} d</b>
       <span class="lab"><i class="dot" style="background:${AMBER}"></i>Median days open</span>
-      <span class="sub2">mean ${m.avg_age_days} days &middot; ${m.pct_over_60d}% open &gt;60d</span>
+      <span class="sub2">mean ${m.avg_age_days} d &middot; ${m.pct_over_60d}% &gt;60d</span>
     </div>
-    <div class="ovw-cell">
+    <div class="kpi-cell">
       <b>${s.pct_part_time ?? 0}%</b>
       <span class="lab"><i class="dot" style="background:${SAGE}"></i>Part-time / flexible</span>
       <span class="sub2">${s.pct_agency ?? 0}% via recruiting agencies</span>
@@ -217,8 +217,10 @@ function renderOverview() {
       : `<dt>Recruiting agencies</dt><dd>${c.pct_agency}%</dd>`;
     return `
       <div class="cc">
-        <h4>${CFLAG[c.country] || ""}${CNAME[c.country] || c.country.toUpperCase()}</h4>
-        <div class="n">${fmt(c.n_postings)}</div>
+        <div class="cc-head">
+          <h4>${CFLAG[c.country] || ""}${CNAME[c.country] || c.country.toUpperCase()}</h4>
+          <span class="n">${fmt(c.n_postings)}</span>
+        </div>
         <p class="sub">${share}% of tracked market &middot; ${fmt(c.employers)} employers</p>
         <dl>
           <dt>Median / Avg days open</dt><dd>${c.median_age_days} d / ${c.avg_age_days} d</dd>
@@ -302,8 +304,8 @@ function initMap() {
     const grand = totByC.de + totByC.ch;
     document.getElementById("ctrytot").innerHTML = `
       <span class="c tot"><b>${fmt(grand)}</b><u>Total</u></span>
-      <span class="c"><i style="background:${CORAL}"></i><b>${fmt(totByC.de)}</b><u>Germany</u><s>${grand ? (100 * totByC.de / grand).toFixed(1) : 0}%</s></span>
-      <span class="c"><i style="background:${SAGE}"></i><b>${fmt(totByC.ch)}</b><u>Switzerland</u><s>${grand ? (100 * totByC.ch / grand).toFixed(1) : 0}%</s></span>`;
+      <span class="c"><i style="background:${STEEL}"></i><b>${fmt(totByC.de)}</b><u>Germany</u><s>${grand ? (100 * totByC.de / grand).toFixed(1) : 0}%</s></span>
+      <span class="c"><i style="background:${CORAL}"></i><b>${fmt(totByC.ch)}</b><u>Switzerland</u><s>${grand ? (100 * totByC.ch / grand).toFixed(1) : 0}%</s></span>`;
 
     // Top 18 cities table
     const topCities = [...valid].sort((a, b) => b.n_postings - a.n_postings).slice(0, 18);
@@ -345,7 +347,7 @@ function initMap() {
       plotted.forEach(p => {
         const intensity = Math.sqrt(p.n_postings / maxPlot);
         const rad = 10 + intensity * 30;
-        const fill = intensity > 0.6 ? "#A63C22" : intensity > 0.35 ? "#D97757" : intensity > 0.18 ? "#C7A87C" : "#6E8CA0";
+        const fill = intensity > 0.6 ? "#9E1F25" : intensity > 0.35 ? "#C95B48" : intensity > 0.18 ? "#2C679B" : "#7BA4C7";
         el("circle", {
           cx: p.x, cy: p.y, r: rad.toFixed(1),
           class: "heat", fill, "fill-opacity": (0.18 + intensity * 0.35).toFixed(2),
@@ -763,7 +765,7 @@ function initSignalsChart() {
         datasets: [{
           label: "% of postings",
           data: rows.map(r => r.pct),
-          backgroundColor: rf === "All specialties" ? CORAL : rcol(rf),
+          backgroundColor: rf === "All specialties" ? STEEL : rcol(rf),
           borderRadius: 4,
         }],
       },
@@ -891,7 +893,7 @@ function initNewPostingsChart() {
 
     const ctx = document.getElementById("npchart").getContext("2d");
     if (npChart) npChart.destroy();
-    const col = activeC === "ch" ? SAGE : CORAL;
+    const col = activeC === "ch" ? CORAL : STEEL;
     npChart = new Chart(ctx, {
       type: "bar",
       data: {
