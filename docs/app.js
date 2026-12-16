@@ -121,7 +121,7 @@ function niceRole(r) {
 const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
 const fmt = n => Number(n || 0).toLocaleString("en-US");
 
-Chart.defaults.font.family = '"IBM Plex Sans", system-ui, sans-serif';
+Chart.defaults.font.family = "'Calibri', 'Carlito', 'Segoe UI', sans-serif";
 Chart.defaults.color = "#3B4C5E";
 Chart.defaults.borderColor = LINE;
 
