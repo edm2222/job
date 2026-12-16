@@ -385,7 +385,8 @@ function initMap() {
     plotted.slice(0, 14).forEach(p => {
       if (labeled.some(o => Math.hypot(o.x - p.x, o.y - p.y) < 34)) return;
       labeled.push(p);
-      const t = el("text", { x: p.x, y: p.y - 6, class: "lbl", "text-anchor": "middle" });
+      const lx = Math.max(36, Math.min(MAP.w - 36, p.x));
+      const t = el("text", { x: lx, y: p.y - 6, class: "lbl", "text-anchor": "middle" });
       t.textContent = niceCity(p.city);
     });
   }

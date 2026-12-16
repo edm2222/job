@@ -1,9 +1,9 @@
 [
  {
   "poster_type": "Direct hospital / clinic",
-  "n_postings": 3753,
+  "n_postings": 3752,
   "pct": 94.3,
-  "avg_age_days": 54.8,
+  "avg_age_days": 54.9,
   "median_age_days": 21.0,
   "pct_over_60d": 25.2
  },

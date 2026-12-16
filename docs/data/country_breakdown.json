@@ -15,16 +15,16 @@
  },
  {
   "country": "ch",
-  "n_postings": 497,
+  "n_postings": 496,
   "employers": 135,
   "avg_age_days": 22.9,
   "median_age_days": 21.0,
-  "pct_over_30d": 24.1,
+  "pct_over_30d": 24.2,
   "pct_over_60d": 0.4,
   "pct_over_90d": 0.2,
   "pct_resident": 17.5,
   "pct_part_time": 74.4,
-  "pct_french": 24.1,
+  "pct_french": 24.2,
   "pct_agency": 8.9
  }
 ]

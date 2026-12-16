@@ -8,7 +8,7 @@
  {
   "bucket": "8-14 days",
   "sort_key": 2,
-  "n_postings": 673,
+  "n_postings": 672,
   "pct": 16.9
  },
  {
@@ -21,7 +21,7 @@
   "bucket": "31-60 days",
   "sort_key": 4,
   "n_postings": 392,
-  "pct": 9.8
+  "pct": 9.9
  },
  {
   "bucket": "61-90 days",

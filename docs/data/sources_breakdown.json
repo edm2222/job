@@ -14,7 +14,7 @@
  {
   "source": "direct_hospital",
   "label": "Direct Hospital ATS (e.g. HUG)",
-  "n_postings": 30,
-  "pct": 0.8
+  "n_postings": 29,
+  "pct": 0.7
  }
 ]

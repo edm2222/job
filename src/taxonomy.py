@@ -76,7 +76,7 @@ EX_NON_PHYSICIAN = (
     r"praxisassistent|assistant[e.]*\s+medical|assistante\s+medicale|"
     r"secretaire\s+medical|arztsekretaer|chefarztsekretaer|praxismanager|"
     r"abrechnungsfachkraft|technicien.*radiolog|radiologiefachperson|"
-    r"operationstechnik|technische[rn]?\s+sterilisations|"
+    r"operationstechnik|technische[rn]?\s+sterilisations|agent[e]?\s+d.exploitation|"
     # Allied health, pharmacy, EMS, psychology (non-physician), pharma sales
     r"\bhebamme\b|sage[\s\-]?femme|\bostetric|physiotherap|ergotherap|"
     r"logopaed|orthophonist|\bapotheker|\bpharmacien|\bpharmazeut|"

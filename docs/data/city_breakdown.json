@@ -1666,15 +1666,6 @@
  },
  {
   "country": "ch",
-  "city": "crans-montana",
-  "n_postings": 5,
-  "avg_age_days": 27.2,
-  "pct_resident": 60.0,
-  "pct_part_time": 40.0,
-  "pct_agency": 20.0
- },
- {
-  "country": "ch",
   "city": "lavigny",
   "n_postings": 5,
   "avg_age_days": 28.4,
@@ -2176,6 +2167,15 @@
   "pct_resident": 0.0,
   "pct_part_time": 75.0,
   "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "crans-montana",
+  "n_postings": 4,
+  "avg_age_days": 32.0,
+  "pct_resident": 75.0,
+  "pct_part_time": 25.0,
+  "pct_agency": 25.0
  },
  {
   "country": "de",

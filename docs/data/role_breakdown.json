@@ -617,20 +617,6 @@
  },
  {
   "country": "ch",
-  "role_group": "general",
-  "role_family": "general / unspecified",
-  "seniority": "specialist",
-  "n_postings": 25,
-  "avg_age_days": 21.0,
-  "median_age_days": 21.0,
-  "pct_over_7d": 88.0,
-  "pct_over_30d": 20.0,
-  "pct_over_60d": 0.0,
-  "pct_over_90d": 0.0,
-  "pct_part_time": 88.0
- },
- {
-  "country": "ch",
   "role_group": "conservative",
   "role_family": "family medicine",
   "seniority": "specialist",
@@ -656,6 +642,20 @@
   "pct_over_60d": 37.5,
   "pct_over_90d": 29.2,
   "pct_part_time": 8.3
+ },
+ {
+  "country": "ch",
+  "role_group": "general",
+  "role_family": "general / unspecified",
+  "seniority": "specialist",
+  "n_postings": 24,
+  "avg_age_days": 21.5,
+  "median_age_days": 21.0,
+  "pct_over_7d": 87.5,
+  "pct_over_30d": 20.8,
+  "pct_over_60d": 0.0,
+  "pct_over_90d": 0.0,
+  "pct_part_time": 87.5
  },
  {
   "country": "de",
