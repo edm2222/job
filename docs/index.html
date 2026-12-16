@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germany &amp; Switzerland Physician Job Market Tracker</title>
+<meta name="description"
+      content="Daily tracker of live physician job postings across Germany and Switzerland (with dedicated Romandie coverage), built from official national portals and direct hospital ATS feeds.">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="style.css?v=1">
+<style>
+  @media(min-width:721px){ html{zoom:.84} }
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:720px){.grid2{grid-template-columns:1fr}}
+  .chartbox{position:relative;height:440px}
+  .maprow{display:grid;grid-template-columns:1.12fr .88fr;gap:22px;align-items:start}
+  @media(max-width:720px){.maprow{grid-template-columns:1fr}}
+
+  .map-plot{border-radius:14px;overflow:hidden;border:1px solid var(--line);
+            background:#EAF0F2;line-height:0}
+  #map{width:100%;height:auto;display:block}
+  #map .nb{fill:#F3EEE6;stroke:#E3D9CA;stroke-width:.8;vector-effect:non-scaling-stroke}
+  #map .dach{stroke:#CBBDA7;stroke-width:1;vector-effect:non-scaling-stroke}
+  #map .lake{fill:#DCE6EA;stroke:#C9D7DD;stroke-width:.6;vector-effect:non-scaling-stroke}
+  #map .clab{font:700 12px "Inter",system-ui,sans-serif;letter-spacing:.2em;
+             fill:#ADA393;pointer-events:none}
+  #map .bub{stroke:#FFFFFF;stroke-width:.8;vector-effect:non-scaling-stroke;
+            cursor:pointer;transition:fill-opacity .12s}
+  #map .bub:hover{fill-opacity:.95;stroke:#221F1A;stroke-width:1.6}
+  #map .lbl{font:650 13px "Inter",system-ui,sans-serif;fill:#221F1A;
+            paint-order:stroke;stroke:#FFFFFF;stroke-width:3.4px;
+            stroke-linejoin:round;pointer-events:none}
+
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;
+          font-size:12.5px;color:#5C5A54;align-items:center;justify-content:center}
+  .legend .sw{display:inline-block;width:12px;height:12px;border-radius:50%;
+              margin-right:6px;vertical-align:-1px}
+  .legend[hidden]{display:none}
+  #leg-heat .ramp{display:block;width:150px;height:11px;flex:0 0 auto;border-radius:99px;
+    border:1px solid var(--line);
+    background:linear-gradient(90deg,#EDEAE2 0%,#9FB4C4 15%,#6E8CA0 35%,#C7A87C 55%,#D97757 75%,#A63C22 100%)}
+  #leg-heat .heatscale{display:inline-flex;align-items:center;gap:10px}
+  #leg-heat em{font-style:normal;white-space:nowrap}
+
+  .rank{width:100%;border-collapse:collapse;font-size:13.5px}
+  .rank th{text-align:left;font-size:12px;color:#8A857C;padding:6px 8px;border-bottom:1px solid #EAE6DC}
+  .rank td{padding:5px 8px;border-bottom:1px solid #EAE6DC}
+  .rank td:first-child{color:#191919;font-weight:600}
+  .rank-city td:first-child{white-space:nowrap;width:1%}
+  .rank-city .barcell{width:32%}
+  .rank-city th.num,.rank-city td.num{text-align:center;font-variant-numeric:tabular-nums}
+  .rank tr.drill{cursor:pointer}
+  .rank tr.drill:hover td{background:#F0EEE6}
+  .rank .b{height:9px;border-radius:2px;display:block}
+  .fl{width:15px;height:10px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+  .fl-ch{width:10px;border-radius:0}
+  .subh{font-size:17px;margin:0 0 8px;color:#5C5A54;font-weight:600}
+
+  .ctry{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:4px}
+  @media(max-width:720px){.ctry{grid-template-columns:1fr}}
+  .cc{border:1px solid var(--line);border-radius:15px;padding:18px 20px;
+      background:#FEFCF8;box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .15s ease}
+  .cc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .cc h4{margin:0 0 4px;font-size:21px;font-weight:700;display:flex;align-items:center;gap:10px}
+  .cc h4 .fl{width:30px;height:20px;margin-right:0;border-radius:3px;flex:0 0 auto}
+  .cc h4 .fl-ch{width:20px;border-radius:0}
+  .cc .n{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:6px 0 2px}
+  .cc .sub{font-size:13.5px;color:#5C5A54;margin:0 0 10px}
+  .cc dl{display:grid;grid-template-columns:1fr auto;gap:5px 10px;margin:0;font-size:14px}
+  .cc dt{color:#5C5A54}
+  .cc dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+
+  .titlerow{display:flex;align-items:center;justify-content:space-between;gap:32px;max-width:920px;margin:0 auto 4px}
+  .titlerow h1{text-align:left;margin:0;max-width:none;flex:1 1 auto;font-size:44px}
+  .hdmark{flex:0 0 auto;width:130px;height:auto;display:block;transform:rotate(-3deg);transition:transform .25s ease}
+  .hdmark:hover{transform:rotate(0) scale(1.04)}
+  header .sub{font-size:19px;max-width:920px}
+  @media(max-width:720px){
+    .titlerow{gap:14px}
+    .titlerow h1{font-size:28px}
+    .hdmark{width:76px}
+    header .sub{font-size:16.5px}
+  }
+
+  .kpiblock{background:none;border:0;box-shadow:none;padding:0;margin-bottom:24px}
+  .ovw{border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow);overflow:hidden}
+  .ovw-lead{padding:22px 22px 20px;text-align:center;border-bottom:1px solid var(--line);background:var(--card)}
+  .ovw-lead .lab{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+                 letter-spacing:.16em;text-transform:uppercase;color:#A8A196}
+  .ovw-lead b{display:block;margin-top:8px;font-size:clamp(28px,5vw,46px);font-weight:700;
+              letter-spacing:-.03em;line-height:1;color:var(--ink)}
+  .ovw-lead .sub2{display:block;margin-top:10px;font-size:15px;color:#8A857C}
+  .ovw-row{display:grid;grid-template-columns:repeat(4,1fr)}
+  .ovw-cell{padding:18px 16px 20px;text-align:center;position:relative}
+  .ovw-cell+.ovw-cell::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:1px;background:var(--line)}
+  .ovw-cell b{display:block;font-size:27px;font-weight:700;letter-spacing:-.02em;line-height:1.1;
+              color:var(--ink);font-variant-numeric:tabular-nums}
+  .ovw-cell .lab{display:inline-flex;align-items:center;gap:7px;margin-top:9px;font-size:14.5px;
+                 font-weight:600;color:var(--ink)}
+  .ovw-cell .dot{width:8px;height:8px;border-radius:50%;flex:0 0 auto}
+  .ovw-cell .sub2{display:block;margin:4px auto 0;font-size:13.5px;line-height:1.45;color:#8A857C;max-width:24ch}
+  @media(max-width:860px){
+    .ovw-row{grid-template-columns:repeat(2,1fr)}
+    .ovw-cell:nth-child(odd)::before{display:none}
+    .ovw-cell:nth-child(n+3){border-top:1px solid var(--line)}
+  }
+
+  .ctot{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+  .ctot .c{display:flex;align-items:baseline;gap:6px;padding:8px 12px;border:1px solid var(--line);
+           border-radius:11px;background:#FDFAF4;box-shadow:var(--shadow);white-space:nowrap}
+  .ctot .c i{width:7px;height:7px;border-radius:50%;flex:none;align-self:center}
+  .ctot .c b{font-size:14.5px;font-weight:700;color:#191919;font-variant-numeric:tabular-nums}
+  .ctot .c u{text-decoration:none;font-size:11.5px;color:#5C5A54}
+  .ctot .c s{text-decoration:none;font-size:11px;color:#8A857C;font-variant-numeric:tabular-nums;padding-left:6px}
+  .ctot .tot{background:#F0EEE6;border-color:#DCD6C8}
+
+  .mapctl{margin:0 0 14px}
+  .ctlrow{display:flex;align-items:center;gap:12px;margin-bottom:9px}
+  .ctlrow-roles{align-items:flex-start;margin-bottom:0}
+  .mapctl .pick{margin:0;flex:1}
+  .ctl-lab{flex:0 0 84px;font-size:12.5px;font-weight:600;color:#8A857C;line-height:1.9}
+  @media(max-width:720px){.ctlrow{flex-direction:column;align-items:flex-start;gap:7px}.ctl-lab{flex:none}}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:11px;overflow:hidden;
+       background:#FDFAF4;box-shadow:var(--shadow)}
+  .seg button{font:600 12.5px/1 "Inter",system-ui,sans-serif;cursor:pointer;padding:9px 16px;border:0;
+              background:transparent;color:var(--slate);transition:.12s}
+  .seg button+button{border-left:1px solid var(--line)}
+  .seg button:hover{background:#F6EFE3;color:var(--ink)}
+  .seg button[aria-pressed="true"]{background:var(--coral);color:#fff}
+
+  .pick{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+  .pick button{font:600 12.5px/1 "Inter",system-ui,sans-serif;cursor:pointer;padding:7px 12px;
+               border-radius:99px;border:1px solid var(--line);background:#FDFAF4;color:var(--slate);transition:.12s}
+  .pick button:hover{border-color:var(--clay);color:var(--ink);transform:translateY(-1px)}
+  .pick button[aria-pressed="true"]{background-color:var(--coral);border-color:var(--coral);color:#fff}
+  .pick button:first-child{background:#fff;border-color:var(--clay);color:var(--ink);font-weight:700;margin-right:10px}
+  .pick button:first-child[aria-pressed="true"]{background-color:var(--ink);border-color:var(--ink);color:#fff}
+
+  /* Postings filters */
+  .pfilters-bar{display:flex;align-items:center;gap:10px;margin:-4px 0 8px}
+  .pfilters-bar .fcount{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;
+                        background:rgba(229,103,67,.16);color:#B04A28}
+  .pfilters-bar .fcount[hidden]{display:none}
+  .pfilters-x{margin-left:auto;display:flex;align-items:center;gap:7px;font:inherit;font-size:12.5px;
+              font-weight:600;color:#8A857C;background:transparent;border:none;padding:4px 2px;cursor:pointer}
+  .pfilters-x:hover{color:#26241F}
+  .pfilterbody[hidden]{display:none}
+
+  .pskills{margin:6px 0 8px;padding:14px 16px 12px;background:#FFF9F0;
+           border:1.5px solid rgba(229,103,67,.35);border-radius:14px}
+  .pskills-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:10px}
+  .pskills-head .subh{margin:0;color:#26241F}
+  .pskills-hint{font-size:13px;color:#8A857C}
+  .pskills-chips{display:flex;flex-wrap:wrap;gap:7px}
+  .pskills-chips button{font:inherit;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;
+    cursor:pointer;border:1.5px solid #DCD6C8;background:#FFFDF8;color:#26241F;transition:.12s}
+  .pskills-chips button .n{font-weight:500;color:#8A857C;margin-left:5px;font-variant-numeric:tabular-nums}
+  .pskills-chips button:hover{border-color:var(--coral);background:rgba(229,103,67,.08)}
+  .pskills-chips button[aria-pressed="true"]{background:var(--coral);border-color:var(--coral);color:#fff}
+  .pskills-chips button[aria-pressed="true"] .n{color:rgba(255,255,255,.85)}
+  .pskills-foot{display:flex;gap:14px;margin-top:10px}
+  .pskills-more,.pskills-clear{font:inherit;font-size:13px;font-weight:600;background:none;border:none;
+    padding:4px 0;cursor:pointer;color:#8A4A2E;text-decoration:underline;text-underline-offset:3px}
+  .pskills-clear[hidden]{display:none}
+
+  .pfilters{display:grid;gap:10px;margin:12px 0 10px;grid-template-columns:repeat(6,1fr) auto}
+  .pfilters input{grid-column:1/-1}
+  .pfilters input,.pfilters select,.pfilters button{
+    width:100%;font:inherit;font-size:13.5px;padding:9px 11px;border:1px solid var(--line);
+    border-radius:9px;background:#FDFAF4;color:#26241F}
+  .pfilters input:focus,.pfilters select:focus{border-color:var(--coral);outline:none;
+    box-shadow:0 0 0 3px rgba(229,103,67,.14)}
+  .pfilters select{cursor:pointer}
+  .pfilters button{cursor:pointer;color:#5C5A54;font-weight:600;background:transparent;border-style:dashed}
+  .pfilters button:hover{background:#F0EEE6;border-style:solid;color:#26241F}
+  @media(max-width:860px){.pfilters{grid-template-columns:repeat(2,1fr)}.pfilters button{grid-column:1/-1}}
+
+  .ptable-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}
+  .ptable{width:100%;border-collapse:collapse;font-size:13.5px;min-width:740px}
+  .ptable th{text-align:left;font-size:12.5px;color:#8A857C;font-weight:600;padding:9px 12px;
+             border-bottom:1px solid #EAE6DC;background:#FAF9F5;position:sticky;top:0}
+  .ptable td{padding:9px 12px;border-bottom:1px solid #F0EEE6;vertical-align:top}
+  .ptable tr:last-child td{border-bottom:none}
+  .ptable tbody tr:hover{background:#FAF9F5}
+  .ptable .num{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .ptable a{color:#26241F;text-decoration:none;font-weight:600;border-bottom:1px solid #DCD6C8}
+  .ptable a:hover{border-bottom-color:#8A4A2E;color:#8A4A2E}
+  .ptable .fam{white-space:nowrap;color:#5C5A54}
+  .ptable .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+  .ptable .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+  .ptable .tag{font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;background:#F0EEE6;color:#5C5A54}
+  .ptable .tag.on{background:rgba(229,103,67,.16);color:#B04A28}
+  .ptable .src-badge{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:6px;
+                     margin-top:4px;letter-spacing:.02em}
+  .src-direct{background:rgba(111,163,127,.18);color:#2D6A4F}
+  .src-jr{background:rgba(92,135,168,.15);color:#355C7D}
+  .src-ba{background:rgba(227,162,63,.16);color:#8A5A10}
+  .ptable .stale{color:#8A4A2E;font-weight:600}
+  .ptable .empty{padding:26px 12px;text-align:center;color:#8A857C}
+
+  .ppag{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin-top:16px}
+  .ppag button{font:inherit;font-size:13px;min-width:34px;padding:7px 10px;border:1px solid #DCD6C8;
+    border-radius:6px;background:#FFFDF8;color:#5C5A54;cursor:pointer}
+  .ppag button[aria-current="page"]{background:var(--coral);border-color:var(--coral);color:#fff;font-weight:700}
+  .ppag button:disabled{opacity:.4;cursor:default}
+
+  /* City comparator */
+  .cmp{display:grid;gap:12px 18px;margin:0 0 18px;grid-template-columns:repeat(3,minmax(0,280px));align-items:end}
+  @media(max-width:720px){.cmp{grid-template-columns:1fr}}
+  .cmp label{font:600 12px/1 "Inter",system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;
+             color:#8A857C;display:flex;flex-direction:column;gap:8px}
+  .cmp select{font:600 14.5px "Inter",system-ui,sans-serif;padding:11px 12px;width:100%;
+    border-radius:10px;border:1px solid var(--line);background:#FDFAF4;color:var(--ink);cursor:pointer}
+
+  /* Hospitals directory grid */
+  .hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  @media(max-width:860px){.hgrid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.hgrid{grid-template-columns:1fr}}
+  .hcard{border:1px solid var(--line);border-radius:13px;padding:14px 16px;background:#FEFCF8;
+         box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px}
+  .hcard-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .hcard h4{margin:0;font-size:15px;font-weight:700;line-height:1.3;color:var(--ink)}
+  .hcard .hmeta{font-size:12.5px;color:#5C5A54;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .hcard .hfoot{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;
+                border-top:1px solid #F0EEE6;font-size:12.5px}
+  .hcard a{color:var(--coral);font-weight:600;text-decoration:none}
+  .hcard a:hover{text-decoration:underline}
+
+  #maptip{position:fixed;z-index:50;pointer-events:none;opacity:0;transition:opacity .1s;
+    background:#26221B;color:#fff;padding:9px 12px;border-radius:10px;font-size:12px;line-height:1.45;
+    box-shadow:0 6px 20px rgba(0,0,0,.22);max-width:240px}
+  #maptip b{display:block;font-size:13px;margin-bottom:2px}
+  #maptip em{font-style:normal;color:#C7A87C}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="wrap navwrap">
+    <a class="brand" href="#overview">DE + CH Physician Job Market</a>
+    <div class="navlinks">
+      <a href="#geo">Map</a>
+      <a href="#postings-section">Postings</a>
+      <a href="#role-profile">Specialties</a>
+      <a href="#hospitals-section">Hospitals</a>
+      <a href="#signals-section">Signals</a>
+      <a href="#compare-section">Compare Cities</a>
+      <a href="#limitations">Limitations</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="titlerow">
+      <h1>Physician job market in Germany &amp; Switzerland</h1>
+      <img class="hdmark" src="assets/de-ch.svg"
+           alt="Map of Germany and Switzerland"
+           width="130" height="196" loading="eager"
+           onerror="this.remove()">
+    </div>
+    <p class="sub">
+      Daily live tracker of human-medicine physician vacancies (Residents, Specialists,
+      Attendings, and Chiefs) across Germany and Switzerland — with dedicated Romandie coverage.
+      Built from official national portals (Bundesagentur für Arbeit &amp; Swiss Job-Room/SECO)
+      and direct hospital ATS feeds (such as HUG Geneva). Dentistry &amp; non-physician roles excluded.
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="kpiblock" id="overview">
+    <div class="ovw">
+      <div class="ovw-lead">
+        <span class="lab">Last updated</span>
+        <b id="kpi-when">-</b>
+        <span class="sub2">refreshed daily via GitHub Actions &middot; 100% open &amp; free data sources</span>
+      </div>
+      <div id="kpi" class="ovw-row"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Germany vs. Switzerland overview</h2>
+    <div id="ctrycards" class="ctry"></div>
+  </section>
+
+  <section id="geo">
+    <h2>Where are physician jobs located?</h2>
+    <p class="note">
+      Filter the map by medical specialty or switch between bubbles and heat map.
+      Click any city bubble or row in the table to browse its live postings below.
+    </p>
+    <div class="mapctl">
+      <div class="ctlrow">
+        <span class="ctl-lab">Map style</span>
+        <div id="mapmode" class="seg">
+          <button type="button" data-mode="bubbles" aria-pressed="true">Bubbles</button>
+          <button type="button" data-mode="heat" aria-pressed="false">Heat map</button>
+        </div>
+      </div>
+      <div class="ctlrow ctlrow-roles">
+        <span class="ctl-lab">Specialty</span>
+        <div id="rolepick" class="pick"></div>
+      </div>
+    </div>
+
+    <div class="ctot" id="ctrytot"></div>
+    <div class="maprow">
+      <div>
+        <div class="map-plot">
+          <svg id="map" viewBox="0 0 600 727" role="img"
+               aria-label="Map of live physician postings in Germany and Switzerland"
+               xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+        <div class="legend" id="leg-bubbles">
+          <span><i class="sw" style="background:#E56743"></i>Germany</span>
+          <span><i class="sw" style="background:#6FA37F"></i>Switzerland</span>
+        </div>
+        <div class="legend" id="leg-heat" hidden>
+          <span class="heatscale">
+            <em>fewer postings</em><i class="ramp"></i><em>more postings</em>
+          </span>
+        </div>
+      </div>
+      <div>
+        <h3 class="subh">Top cities by listings</h3>
+        <table class="rank rank-city">
+          <thead><tr>
+            <th>City</th><th></th>
+            <th class="num">Listings</th>
+            <th class="num">Avg&nbsp;days</th>
+          </tr></thead>
+          <tbody id="cityrank"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="postings-section">
+    <h2>Browse all live physician postings</h2>
+
+    <div class="pfilters-bar">
+      <span class="fcount" id="pfiltercount" hidden></span>
+      <button class="pfilters-x" id="pfiltertoggle" type="button"
+              aria-expanded="true" aria-controls="pfilterbody">
+        <span class="xlabel">Hide signal filters</span>
+      </button>
+    </div>
+    <div class="pfilterbody" id="pfilterbody">
+      <div class="pskills" id="pskills">
+        <div class="pskills-head">
+          <h3 class="subh">Filter by work model, benefit, or clinical qualification</h3>
+          <span class="pskills-hint">Pick one or more chips. Postings matching the most appear first.</span>
+        </div>
+        <div class="pskills-chips" id="pskillchips" role="group" aria-label="Clinical and benefit signals"></div>
+        <div class="pskills-foot">
+          <button id="pskillmore" type="button" class="pskills-more" aria-expanded="false">Show all signals</button>
+          <button id="pskillclear" type="button" class="pskills-clear" hidden>Clear signals</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="pfilters">
+      <input id="pq" type="search" autocomplete="off"
+             placeholder="Search job title, hospital, city, or specialty…"
+             aria-label="Search postings">
+      <select id="pfam" aria-label="Filter by specialty"></select>
+      <select id="pctry" aria-label="Filter by country or region"></select>
+      <select id="pcity" aria-label="Filter by city"></select>
+      <select id="psen" aria-label="Filter by career level"></select>
+      <select id="psrc" aria-label="Filter by data source"></select>
+      <select id="psort" aria-label="Sort postings">
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+      </select>
+      <button id="pclear" type="button">Clear</button>
+    </div>
+
+    <p class="note" id="pcount"></p>
+    <div class="ptable-wrap">
+      <table class="ptable">
+        <thead>
+          <tr>
+            <th>Title &amp; Signals</th><th>Hospital / Employer</th><th>City</th>
+            <th>Specialty</th><th>Level</th><th class="num">Days open</th>
+          </tr>
+        </thead>
+        <tbody id="pbody"></tbody>
+      </table>
+    </div>
+    <nav class="ppag" id="ppag" aria-label="Postings pagination"></nav>
+  </section>
+
+  <section id="role-profile" class="compact">
+    <h2>Each specialty up close</h2>
+    <p class="note">
+      Pick any medical specialty to inspect its career-level mix (Resident / Specialist / Attending / Chief),
+      Germany vs. Switzerland split, top cities, and most-mentioned qualifications &amp; benefits.
+    </p>
+    <div class="rp-chips" id="rp-chips" role="group" aria-label="Choose a specialty"></div>
+    <div class="rp-head">
+      <div class="rp-title"><span class="rp-tag" id="rp-tag"></span>
+        <h3 id="rp-name"></h3></div>
+      <button class="rp-go" type="button" id="rp-posts"></button>
+      <p class="rp-sum" id="rp-sum" aria-live="polite"></p>
+    </div>
+    <div class="rp-kpis" id="rp-kpis"></div>
+    <div class="rp-grid">
+      <figure class="rp-card">
+        <h4>Top cities</h4>
+        <p class="rp-sub" id="rp-where-sub"></p>
+        <div class="hb" id="rp-where"></div>
+        <p class="rp-foot">Click a city to filter its postings</p>
+      </figure>
+      <div class="rp-stack">
+        <figure class="rp-card">
+          <h4>Career level</h4>
+          <p class="rp-sub">Resident, Specialist, Attending, Chief</p>
+          <div class="hb" id="rp-sen"></div>
+        </figure>
+        <figure class="rp-card">
+          <h4>Country split</h4>
+          <p class="rp-sub">Germany vs. Switzerland</p>
+          <div class="hb" id="rp-ctry"></div>
+        </figure>
+      </div>
+      <figure class="rp-card">
+        <h4>Top qualifications &amp; work signals</h4>
+        <p class="rp-sub">Share of this specialty's postings</p>
+        <div class="hb" id="rp-skills"></div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="hospitals-section">
+    <h2>Major Hospitals Directory (DE &amp; CH + Romandie)</h2>
+    <p class="note">
+      Direct links to major university, cantonal, and hospital-group career portals — highlighting
+      live vacancy counts matched in today's run and whether the hospital is connected directly via ATS API
+      or indexed via national portals.
+    </p>
+    <div class="ctlrow">
+      <span class="ctl-lab">Region</span>
+      <div id="hfilt" class="seg">
+        <button type="button" data-hf="all" aria-pressed="true">All</button>
+        <button type="button" data-hf="romandie" aria-pressed="false">Romandie (FR-CH)</button>
+        <button type="button" data-hf="ch" aria-pressed="false">All Switzerland</button>
+        <button type="button" data-hf="de" aria-pressed="false">Germany</button>
+      </div>
+    </div>
+    <div id="hgrid" class="hgrid"></div>
+  </section>
+
+  <section id="signals-section">
+    <h2>Work models, benefits &amp; clinical qualifications</h2>
+    <p class="note">
+      Share of live physician postings mentioning each signal (or flagged in official API metadata such as
+      part-time, permanent contract, shifts, or telemedicine). Filter by specialty to compare.
+    </p>
+    <div class="mapctl">
+      <div class="ctlrow ctlrow-roles">
+        <span class="ctl-lab">Specialty</span>
+        <div id="srpick" class="pick"></div>
+      </div>
+    </div>
+    <div class="chartbox"><canvas id="skillrole"></canvas></div>
+  </section>
+
+  <section id="compare-section">
+    <h2>Compare two cities head to head</h2>
+    <p class="note">
+      Pick any two German or Swiss cities with at least 3 live physician postings, and optionally filter to one specialty.
+    </p>
+    <div class="cmp">
+      <label>City A <select id="cmpA"></select></label>
+      <label>City B <select id="cmpB"></select></label>
+      <label>Specialty <select id="cmpRole"></select></label>
+    </div>
+    <div class="maprow">
+      <div><canvas id="citycmp" height="320"></canvas></div>
+      <div>
+        <h3 class="subh">Actual figures</h3>
+        <table class="rank"><tbody id="cmptable"></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section id="newposts-section">
+    <h2>New physician postings per day (last 60 days)</h2>
+    <p class="note">
+      Counted by original publication date reported by the source portal, with a 7-day rolling average.
+    </p>
+    <div class="mapctl">
+      <div class="ctlrow">
+        <span class="ctl-lab">Country</span>
+        <div id="npcountry" class="pick">
+          <button type="button" data-c="all" aria-pressed="true">DE + CH</button>
+          <button type="button" data-c="de" aria-pressed="false">Germany</button>
+          <button type="button" data-c="ch" aria-pressed="false">Switzerland</button>
+        </div>
+      </div>
+    </div>
+    <canvas id="npchart" height="200"></canvas>
+  </section>
+
+  <section class="caveats" id="limitations">
+    <h2>Data sources, scope &amp; limitations</h2>
+    <div id="src-summary" style="margin-bottom:14px"></div>
+    <ul>
+      <li><strong>Data sources:</strong> Germany is pulled from the official <em>Bundesagentur für Arbeit</em> Jobsuche API (v6).
+          Switzerland is pulled from the official <em>Swiss Job-Room (SECO)</em> API (covering DE, FR, and IT cantons, with
+          dedicated Romandie queries across GE, VD, VS, NE, FR, JU — which also indexes Jobup) plus direct ATS feeds
+          (starting with <em>HUG Geneva</em> via SmartRecruiters).</li>
+      <li><strong>Human medicine physicians only:</strong> Dentistry (<em>Zahnarzt / Médecin-dentiste</em>), veterinary medicine,
+          nursing (<em>Pflege / Infirmier</em>), medical assistants (<em>MFA/MPA</em>), and student/internship listings are
+          automatically excluded.</li>
+      <li><strong>Not 100% of the market:</strong> Many German and Swiss hospitals fill <em>Assistenzarzt</em> spots via
+          <em>Initiativbewerbung</em> without posting publicly, and smaller clinics that only post on their own website without
+          syndicating to national portals are not yet captured unless connected via our Hospital Directory.</li>
+      <li><strong>Cross-source deduplication:</strong> Identical postings appearing in multiple sources are deduplicated by
+          normalized title, employer, city, and country (preferring direct hospital ATS links when available).</li>
+      <li><strong>Inspired by:</strong> <a href="https://github.com/Chrisinho8/DACH-data-job-market" target="_blank" rel="noopener">DACH-data-job-market</a>
+          by Christoph Ruckensteiner (MIT License). Map borders from Natural Earth (public domain).</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p class="byline">
+      DE + CH Physician Job Market Tracker &middot;
+      Data: Bundesagentur für Arbeit (DE), Swiss Job-Room / SECO (CH), HUG SmartRecruiters &middot;
+      Map: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>
+    </p>
+  </footer>
+</main>
+
+<div id="maptip" role="tooltip"></div>
+<script src="map_geom.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

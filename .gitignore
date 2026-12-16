@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Raw API caches (rebuilt daily, never committed)
+data/raw/
+
+# OS
+.DS_Store
