@@ -1,5 +1,7 @@
 # Germany & Switzerland Physician Job Market Tracker
 
+**[Open the live tracker → https://edm2222.github.io/job/](https://edm2222.github.io/job/)**
+
 A daily, zero-cost tracker of live **human-medicine physician vacancies** across **Germany and Switzerland** (excluding Austria), with dedicated coverage of **French-speaking Switzerland (Romandie: GE, VD, VS, NE, FR, JU)**.
 
 Inspired by [Chrisinho8/DACH-data-job-market](https://github.com/Chrisinho8/DACH-data-job-market) (MIT License).
