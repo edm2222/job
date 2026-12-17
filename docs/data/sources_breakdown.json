@@ -2,19 +2,19 @@
  {
   "source": "ba_de",
   "label": "Bundesagentur für Arbeit (DE)",
-  "n_postings": 3483,
-  "pct": 87.5
+  "n_postings": 3469,
+  "pct": 87.7
  },
  {
   "source": "jobroom_ch",
   "label": "Swiss Job-Room / SECO (CH)",
-  "n_postings": 467,
+  "n_postings": 461,
   "pct": 11.7
  },
  {
   "source": "direct_hospital",
   "label": "Direct Hospital ATS (e.g. HUG)",
-  "n_postings": 29,
+  "n_postings": 26,
   "pct": 0.7
  }
 ]

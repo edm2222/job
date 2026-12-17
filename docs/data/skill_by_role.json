@@ -3,21 +3,21 @@
   "role_family": "anesthesia & icu",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 286,
+  "n_postings": 285,
   "role_postings": 373,
-  "pct_role_postings": 76.7,
-  "avg_age_days": 59.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "pct_role_postings": 76.4,
+  "avg_age_days": 60.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 103,
+  "n_postings": 104,
   "role_postings": 373,
-  "pct_role_postings": 27.6,
-  "avg_age_days": 70.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "pct_role_postings": 27.9,
+  "avg_age_days": 70.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -26,8 +26,8 @@
   "n_postings": 87,
   "role_postings": 373,
   "pct_role_postings": 23.3,
-  "avg_age_days": 55.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 56.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -36,18 +36,18 @@
   "n_postings": 46,
   "role_postings": 373,
   "pct_role_postings": 12.3,
-  "avg_age_days": 66.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 67.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
-  "n_postings": 30,
+  "n_postings": 31,
   "role_postings": 373,
-  "pct_role_postings": 8.0,
-  "avg_age_days": 115.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "pct_role_postings": 8.3,
+  "avg_age_days": 112.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -56,8 +56,8 @@
   "n_postings": 20,
   "role_postings": 373,
   "pct_role_postings": 5.4,
-  "avg_age_days": 52.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 53.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -66,8 +66,8 @@
   "n_postings": 19,
   "role_postings": 373,
   "pct_role_postings": 5.1,
-  "avg_age_days": 49.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 50.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -76,8 +76,8 @@
   "n_postings": 10,
   "role_postings": 373,
   "pct_role_postings": 2.7,
-  "avg_age_days": 18.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 19.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -86,8 +86,8 @@
   "n_postings": 8,
   "role_postings": 373,
   "pct_role_postings": 2.1,
-  "avg_age_days": 8.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 9.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -96,8 +96,8 @@
   "n_postings": 5,
   "role_postings": 373,
   "pct_role_postings": 1.3,
-  "avg_age_days": 24.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 25.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -106,8 +106,8 @@
   "n_postings": 5,
   "role_postings": 373,
   "pct_role_postings": 1.3,
-  "avg_age_days": 14.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 15.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -116,8 +116,8 @@
   "n_postings": 3,
   "role_postings": 373,
   "pct_role_postings": 0.8,
-  "avg_age_days": 17.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 18.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -126,8 +126,8 @@
   "n_postings": 3,
   "role_postings": 373,
   "pct_role_postings": 0.8,
-  "avg_age_days": 30.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 31.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -136,8 +136,8 @@
   "n_postings": 3,
   "role_postings": 373,
   "pct_role_postings": 0.8,
-  "avg_age_days": 6.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 7.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -146,8 +146,8 @@
   "n_postings": 2,
   "role_postings": 373,
   "pct_role_postings": 0.5,
-  "avg_age_days": 11.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 12.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "anesthesia & icu",
@@ -156,948 +156,958 @@
   "n_postings": 2,
   "role_postings": 373,
   "pct_role_postings": 0.5,
-  "avg_age_days": 19.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 20.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "dermatology",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 52,
-  "role_postings": 58,
-  "pct_role_postings": 89.7,
-  "avg_age_days": 28.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 48,
+  "role_postings": 54,
+  "pct_role_postings": 88.9,
+  "avg_age_days": 30.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "dermatology",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 23,
-  "role_postings": 58,
-  "pct_role_postings": 39.7,
-  "avg_age_days": 36.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 21,
+  "role_postings": 54,
+  "pct_role_postings": 38.9,
+  "avg_age_days": 37.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "dermatology",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
-  "n_postings": 11,
-  "role_postings": 58,
-  "pct_role_postings": 19.0,
-  "avg_age_days": 14.9,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 8,
+  "role_postings": 54,
+  "pct_role_postings": 14.8,
+  "avg_age_days": 20.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "dermatology",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
   "n_postings": 2,
-  "role_postings": 58,
-  "pct_role_postings": 3.4,
-  "avg_age_days": 29.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 54,
+  "pct_role_postings": 3.7,
+  "avg_age_days": 30.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "dermatology",
   "skill": "university_hospital",
   "skill_category": "setting",
   "n_postings": 2,
-  "role_postings": 58,
-  "pct_role_postings": 3.4,
-  "avg_age_days": 29.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 54,
+  "pct_role_postings": 3.7,
+  "avg_age_days": 30.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 354,
-  "role_postings": 427,
-  "pct_role_postings": 82.9,
-  "avg_age_days": 30.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 347,
+  "role_postings": 424,
+  "pct_role_postings": 81.8,
+  "avg_age_days": 30.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "part_time",
   "skill_category": "work_model",
   "n_postings": 174,
-  "role_postings": 427,
-  "pct_role_postings": 40.7,
-  "avg_age_days": 53.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 424,
+  "pct_role_postings": 41.0,
+  "avg_age_days": 54.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
-  "n_postings": 124,
-  "role_postings": 427,
-  "pct_role_postings": 29.0,
-  "avg_age_days": 17.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 120,
+  "role_postings": 424,
+  "pct_role_postings": 28.3,
+  "avg_age_days": 19.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "telemedicine_remote",
   "skill_category": "work_model",
   "n_postings": 14,
-  "role_postings": 427,
+  "role_postings": 424,
   "pct_role_postings": 3.3,
-  "avg_age_days": 17.1,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 18.1,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
   "n_postings": 8,
-  "role_postings": 427,
+  "role_postings": 424,
   "pct_role_postings": 1.9,
-  "avg_age_days": 73.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 74.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 7,
-  "role_postings": 427,
-  "pct_role_postings": 1.6,
-  "avg_age_days": 27.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 424,
+  "pct_role_postings": 1.7,
+  "avg_age_days": 28.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "geriatrics",
   "skill_category": "clinical_qual",
   "n_postings": 4,
-  "role_postings": 427,
+  "role_postings": 424,
   "pct_role_postings": 0.9,
-  "avg_age_days": 17.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 18.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "cardiology",
   "skill_category": "subspecialty",
   "n_postings": 3,
-  "role_postings": 427,
+  "role_postings": 424,
   "pct_role_postings": 0.7,
-  "avg_age_days": 115.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 116.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "diabetology",
   "skill_category": "subspecialty",
   "n_postings": 2,
-  "role_postings": 427,
+  "role_postings": 424,
   "pct_role_postings": 0.5,
-  "avg_age_days": 75.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 76.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "family medicine",
   "skill": "gastroenterology",
   "skill_category": "subspecialty",
   "n_postings": 2,
-  "role_postings": 427,
+  "role_postings": 424,
   "pct_role_postings": 0.5,
-  "avg_age_days": 165.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 166.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 176,
-  "role_postings": 239,
-  "pct_role_postings": 73.6,
-  "avg_age_days": 63.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 169,
+  "role_postings": 229,
+  "pct_role_postings": 73.8,
+  "avg_age_days": 54.9,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 52,
-  "role_postings": 239,
+  "n_postings": 50,
+  "role_postings": 229,
   "pct_role_postings": 21.8,
   "avg_age_days": 73.9,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
   "n_postings": 14,
-  "role_postings": 239,
-  "pct_role_postings": 5.9,
-  "avg_age_days": 74.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 229,
+  "pct_role_postings": 6.1,
+  "avg_age_days": 75.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 4,
-  "role_postings": 239,
+  "role_postings": 229,
   "pct_role_postings": 1.7,
-  "avg_age_days": 19.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 20.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
   "n_postings": 4,
-  "role_postings": 239,
+  "role_postings": 229,
   "pct_role_postings": 1.7,
-  "avg_age_days": 22.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 23.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "research_teaching",
   "skill_category": "academic",
   "n_postings": 3,
-  "role_postings": 239,
+  "role_postings": 229,
   "pct_role_postings": 1.3,
-  "avg_age_days": 25.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 26.3,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 2,
-  "role_postings": 239,
-  "pct_role_postings": 0.8,
-  "avg_age_days": 13.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 229,
+  "pct_role_postings": 0.9,
+  "avg_age_days": 14.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general & visceral surgery",
   "skill": "ultrasound",
   "skill_category": "procedures",
   "n_postings": 2,
-  "role_postings": 239,
-  "pct_role_postings": 0.8,
-  "avg_age_days": 9.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 229,
+  "pct_role_postings": 0.9,
+  "avg_age_days": 10.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 139,
-  "role_postings": 212,
-  "pct_role_postings": 65.6,
-  "avg_age_days": 54.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 136,
+  "role_postings": 208,
+  "pct_role_postings": 65.4,
+  "avg_age_days": 52.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 125,
-  "role_postings": 212,
-  "pct_role_postings": 59.0,
-  "avg_age_days": 47.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 120,
+  "role_postings": 208,
+  "pct_role_postings": 57.7,
+  "avg_age_days": 46.9,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
-  "n_postings": 26,
-  "role_postings": 212,
-  "pct_role_postings": 12.3,
-  "avg_age_days": 75.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
- },
- {
-  "role_family": "general / unspecified",
-  "skill": "emergency_medicine",
-  "skill_category": "clinical_qual",
-  "n_postings": 8,
-  "role_postings": 212,
-  "pct_role_postings": 3.8,
-  "avg_age_days": 9.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
- },
- {
-  "role_family": "general / unspecified",
-  "skill": "research_teaching",
-  "skill_category": "academic",
-  "n_postings": 8,
-  "role_postings": 212,
-  "pct_role_postings": 3.8,
-  "avg_age_days": 20.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 24,
+  "role_postings": 208,
+  "pct_role_postings": 11.5,
+  "avg_age_days": 80.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 8,
-  "role_postings": 212,
+  "role_postings": 208,
   "pct_role_postings": 3.8,
-  "avg_age_days": 14.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 15.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "general / unspecified",
+  "skill": "emergency_medicine",
+  "skill_category": "clinical_qual",
+  "n_postings": 7,
+  "role_postings": 208,
+  "pct_role_postings": 3.4,
+  "avg_age_days": 10.9,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "general / unspecified",
+  "skill": "research_teaching",
+  "skill_category": "academic",
+  "n_postings": 7,
+  "role_postings": 208,
+  "pct_role_postings": 3.4,
+  "avg_age_days": 23.1,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "ultrasound",
   "skill_category": "procedures",
   "n_postings": 6,
-  "role_postings": 212,
-  "pct_role_postings": 2.8,
-  "avg_age_days": 10.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 208,
+  "pct_role_postings": 2.9,
+  "avg_age_days": 11.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "general / unspecified",
+  "skill": "outpatient_mvz",
+  "skill_category": "setting",
+  "n_postings": 5,
+  "role_postings": 208,
+  "pct_role_postings": 2.4,
+  "avg_age_days": 22.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
   "n_postings": 5,
-  "role_postings": 212,
+  "role_postings": 208,
   "pct_role_postings": 2.4,
-  "avg_age_days": 16.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
- },
- {
-  "role_family": "general / unspecified",
-  "skill": "outpatient_mvz",
-  "skill_category": "setting",
-  "n_postings": 4,
-  "role_postings": 212,
-  "pct_role_postings": 1.9,
-  "avg_age_days": 26.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 17.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "intensive_care",
   "skill_category": "clinical_qual",
   "n_postings": 3,
-  "role_postings": 212,
+  "role_postings": 208,
   "pct_role_postings": 1.4,
-  "avg_age_days": 131.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 132.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "palliative_care",
   "skill_category": "clinical_qual",
   "n_postings": 2,
-  "role_postings": 212,
-  "pct_role_postings": 0.9,
-  "avg_age_days": 29.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 208,
+  "pct_role_postings": 1.0,
+  "avg_age_days": 30.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "general / unspecified",
   "skill": "no_night_shifts",
   "skill_category": "work_model",
   "n_postings": 2,
-  "role_postings": 212,
-  "pct_role_postings": 0.9,
-  "avg_age_days": 41.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 208,
+  "pct_role_postings": 1.0,
+  "avg_age_days": 42.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 561,
-  "role_postings": 720,
-  "pct_role_postings": 77.9,
-  "avg_age_days": 62.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 567,
+  "role_postings": 721,
+  "pct_role_postings": 78.6,
+  "avg_age_days": 62.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 183,
-  "role_postings": 720,
-  "pct_role_postings": 25.4,
-  "avg_age_days": 50.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 187,
+  "role_postings": 721,
+  "pct_role_postings": 25.9,
+  "avg_age_days": 51.1,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "geriatrics",
   "skill_category": "clinical_qual",
-  "n_postings": 131,
-  "role_postings": 720,
-  "pct_role_postings": 18.2,
+  "n_postings": 132,
+  "role_postings": 721,
+  "pct_role_postings": 18.3,
   "avg_age_days": 78.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "gastroenterology",
   "skill_category": "subspecialty",
   "n_postings": 111,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 15.4,
-  "avg_age_days": 82.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 82.9,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "cardiology",
   "skill_category": "subspecialty",
-  "n_postings": 96,
-  "role_postings": 720,
-  "pct_role_postings": 13.3,
-  "avg_age_days": 49.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 94,
+  "role_postings": 721,
+  "pct_role_postings": 13.0,
+  "avg_age_days": 48.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 55,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 7.6,
-  "avg_age_days": 11.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 12.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "oncology",
   "skill_category": "subspecialty",
-  "n_postings": 53,
-  "role_postings": 720,
-  "pct_role_postings": 7.4,
-  "avg_age_days": 41.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 51,
+  "role_postings": 721,
+  "pct_role_postings": 7.1,
+  "avg_age_days": 44.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
-  "n_postings": 42,
-  "role_postings": 720,
-  "pct_role_postings": 5.8,
-  "avg_age_days": 63.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 44,
+  "role_postings": 721,
+  "pct_role_postings": 6.1,
+  "avg_age_days": 61.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 28,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 3.9,
-  "avg_age_days": 22.1,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 23.9,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
-  "n_postings": 16,
-  "role_postings": 720,
-  "pct_role_postings": 2.2,
-  "avg_age_days": 16.9,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 15,
+  "role_postings": 721,
+  "pct_role_postings": 2.1,
+  "avg_age_days": 18.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "research_teaching",
   "skill_category": "academic",
-  "n_postings": 14,
-  "role_postings": 720,
-  "pct_role_postings": 1.9,
-  "avg_age_days": 23.9,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 15,
+  "role_postings": 721,
+  "pct_role_postings": 2.1,
+  "avg_age_days": 23.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "ultrasound",
   "skill_category": "procedures",
   "n_postings": 13,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 1.8,
-  "avg_age_days": 17.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 18.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "university_hospital",
   "skill_category": "setting",
   "n_postings": 11,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 1.5,
-  "avg_age_days": 14.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 15.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
-  "skill": "no_night_shifts",
-  "skill_category": "work_model",
+  "skill": "emergency_medicine",
+  "skill_category": "clinical_qual",
   "n_postings": 9,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 1.2,
-  "avg_age_days": 20.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 10.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "diabetology",
   "skill_category": "subspecialty",
   "n_postings": 8,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 1.1,
-  "avg_age_days": 22.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 23.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
-  "skill": "full_residency_accreditation",
-  "skill_category": "academic",
-  "n_postings": 7,
-  "role_postings": 720,
-  "pct_role_postings": 1.0,
-  "avg_age_days": 14.9,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "skill": "no_night_shifts",
+  "skill_category": "work_model",
+  "n_postings": 8,
+  "role_postings": 721,
+  "pct_role_postings": 1.1,
+  "avg_age_days": 23.9,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "endoscopy",
   "skill_category": "procedures",
   "n_postings": 6,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.8,
-  "avg_age_days": 22.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 23.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
-  "skill": "emergency_medicine",
-  "skill_category": "clinical_qual",
+  "skill": "full_residency_accreditation",
+  "skill_category": "academic",
   "n_postings": 6,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.8,
-  "avg_age_days": 7.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 17.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "intensive_care",
   "skill_category": "clinical_qual",
   "n_postings": 5,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.7,
-  "avg_age_days": 31.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 32.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "telemedicine_remote",
   "skill_category": "work_model",
   "n_postings": 3,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.4,
-  "avg_age_days": 10.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 11.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "housing_support",
   "skill_category": "benefits",
   "n_postings": 3,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.4,
-  "avg_age_days": 41.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 42.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "minimally_invasive_robotics",
   "skill_category": "procedures",
   "n_postings": 2,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.3,
-  "avg_age_days": 16.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 17.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "imaging_mri_ct",
   "skill_category": "procedures",
   "n_postings": 2,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.3,
-  "avg_age_days": 22.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 23.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "internal medicine",
   "skill": "training_budget",
   "skill_category": "benefits",
   "n_postings": 2,
-  "role_postings": 720,
+  "role_postings": 721,
   "pct_role_postings": 0.3,
-  "avg_age_days": 11.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 12.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "internal medicine",
+  "skill": "french_language",
+  "skill_category": "credentials",
+  "n_postings": 2,
+  "role_postings": 721,
+  "pct_role_postings": 0.3,
+  "avg_age_days": 28.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 157,
-  "role_postings": 220,
-  "pct_role_postings": 71.4,
-  "avg_age_days": 49.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 163,
+  "role_postings": 227,
+  "pct_role_postings": 71.8,
+  "avg_age_days": 50.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 57,
-  "role_postings": 220,
-  "pct_role_postings": 25.9,
-  "avg_age_days": 106.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 60,
+  "role_postings": 227,
+  "pct_role_postings": 26.4,
+  "avg_age_days": 106.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
   "n_postings": 14,
-  "role_postings": 220,
-  "pct_role_postings": 6.4,
-  "avg_age_days": 84.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 227,
+  "pct_role_postings": 6.2,
+  "avg_age_days": 85.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 9,
-  "role_postings": 220,
-  "pct_role_postings": 4.1,
-  "avg_age_days": 8.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 227,
+  "pct_role_postings": 4.0,
+  "avg_age_days": 9.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 4,
-  "role_postings": 220,
+  "role_postings": 227,
   "pct_role_postings": 1.8,
-  "avg_age_days": 29.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 30.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "research_teaching",
   "skill_category": "academic",
   "n_postings": 3,
-  "role_postings": 220,
-  "pct_role_postings": 1.4,
-  "avg_age_days": 27.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 227,
+  "pct_role_postings": 1.3,
+  "avg_age_days": 28.3,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "french_language",
   "skill_category": "credentials",
   "n_postings": 2,
-  "role_postings": 220,
+  "role_postings": 227,
   "pct_role_postings": 0.9,
-  "avg_age_days": 14.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 15.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
   "n_postings": 2,
-  "role_postings": 220,
+  "role_postings": 227,
   "pct_role_postings": 0.9,
-  "avg_age_days": 26.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 27.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "neurology",
   "skill": "full_residency_accreditation",
   "skill_category": "academic",
   "n_postings": 2,
-  "role_postings": 220,
+  "role_postings": 227,
   "pct_role_postings": 0.9,
-  "avg_age_days": 38.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 39.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 89,
-  "role_postings": 100,
-  "pct_role_postings": 89.0,
-  "avg_age_days": 96.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 90,
+  "role_postings": 101,
+  "pct_role_postings": 89.1,
+  "avg_age_days": 94.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 33,
-  "role_postings": 100,
-  "pct_role_postings": 33.0,
-  "avg_age_days": 79.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
- },
- {
-  "role_family": "ob / gyn",
-  "skill": "night_weekend_shifts",
-  "skill_category": "work_model",
-  "n_postings": 6,
-  "role_postings": 100,
-  "pct_role_postings": 6.0,
-  "avg_age_days": 124.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 32,
+  "role_postings": 101,
+  "pct_role_postings": 31.7,
+  "avg_age_days": 76.3,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "oncology",
   "skill_category": "subspecialty",
+  "n_postings": 6,
+  "role_postings": 101,
+  "pct_role_postings": 5.9,
+  "avg_age_days": 7.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "ob / gyn",
+  "skill": "night_weekend_shifts",
+  "skill_category": "work_model",
   "n_postings": 5,
-  "role_postings": 100,
+  "role_postings": 101,
   "pct_role_postings": 5.0,
-  "avg_age_days": 8.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 108.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "ob / gyn",
+  "skill": "approbation_fmh",
+  "skill_category": "credentials",
+  "n_postings": 4,
+  "role_postings": 101,
+  "pct_role_postings": 4.0,
+  "avg_age_days": 5.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "ultrasound",
   "skill_category": "procedures",
   "n_postings": 3,
-  "role_postings": 100,
+  "role_postings": 101,
   "pct_role_postings": 3.0,
-  "avg_age_days": 16.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
- },
- {
-  "role_family": "ob / gyn",
-  "skill": "approbation_fmh",
-  "skill_category": "credentials",
-  "n_postings": 3,
-  "role_postings": 100,
-  "pct_role_postings": 3.0,
-  "avg_age_days": 6.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 17.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "research_teaching",
   "skill_category": "academic",
   "n_postings": 3,
-  "role_postings": 100,
+  "role_postings": 101,
   "pct_role_postings": 3.0,
-  "avg_age_days": 8.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 9.3,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 2,
-  "role_postings": 100,
+  "role_postings": 101,
   "pct_role_postings": 2.0,
-  "avg_age_days": 10.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 11.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "endoscopy",
   "skill_category": "procedures",
   "n_postings": 2,
-  "role_postings": 100,
+  "role_postings": 101,
   "pct_role_postings": 2.0,
-  "avg_age_days": 3.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 4.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ob / gyn",
   "skill": "no_night_shifts",
   "skill_category": "work_model",
   "n_postings": 2,
-  "role_postings": 100,
+  "role_postings": 101,
   "pct_role_postings": 2.0,
-  "avg_age_days": 3.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 4.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "occupational & rehab",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 285,
-  "role_postings": 315,
-  "pct_role_postings": 90.5,
-  "avg_age_days": 35.1,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 287,
+  "role_postings": 319,
+  "pct_role_postings": 90.0,
+  "avg_age_days": 35.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "occupational & rehab",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 124,
-  "role_postings": 315,
-  "pct_role_postings": 39.4,
-  "avg_age_days": 49.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 119,
+  "role_postings": 319,
+  "pct_role_postings": 37.3,
+  "avg_age_days": 50.9,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "occupational & rehab",
   "skill": "telemedicine_remote",
   "skill_category": "work_model",
   "n_postings": 2,
-  "role_postings": 315,
+  "role_postings": 319,
   "pct_role_postings": 0.6,
-  "avg_age_days": 23.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 24.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "occupational & rehab",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 2,
-  "role_postings": 315,
+  "role_postings": 319,
   "pct_role_postings": 0.6,
-  "avg_age_days": 12.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 13.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ophthalmology",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 61,
-  "role_postings": 86,
-  "pct_role_postings": 70.9,
-  "avg_age_days": 62.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 49,
+  "role_postings": 75,
+  "pct_role_postings": 65.3,
+  "avg_age_days": 29.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ophthalmology",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 32,
-  "role_postings": 86,
-  "pct_role_postings": 37.2,
-  "avg_age_days": 102.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 22,
+  "role_postings": 75,
+  "pct_role_postings": 29.3,
+  "avg_age_days": 55.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "ophthalmology",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 2,
-  "role_postings": 86,
-  "pct_role_postings": 2.3,
-  "avg_age_days": 1.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 75,
+  "pct_role_postings": 2.7,
+  "avg_age_days": 2.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 162,
-  "role_postings": 206,
-  "pct_role_postings": 78.6,
-  "avg_age_days": 73.9,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 165,
+  "role_postings": 211,
+  "pct_role_postings": 78.2,
+  "avg_age_days": 69.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "part_time",
   "skill_category": "work_model",
   "n_postings": 38,
-  "role_postings": 206,
-  "pct_role_postings": 18.4,
-  "avg_age_days": 71.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 211,
+  "pct_role_postings": 18.0,
+  "avg_age_days": 64.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
   "n_postings": 8,
-  "role_postings": 206,
-  "pct_role_postings": 3.9,
-  "avg_age_days": 77.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 211,
+  "pct_role_postings": 3.8,
+  "avg_age_days": 78.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
-  "n_postings": 6,
-  "role_postings": 206,
-  "pct_role_postings": 2.9,
-  "avg_age_days": 20.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 7,
+  "role_postings": 211,
+  "pct_role_postings": 3.3,
+  "avg_age_days": 18.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
   "n_postings": 4,
-  "role_postings": 206,
+  "role_postings": 211,
   "pct_role_postings": 1.9,
-  "avg_age_days": 19.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 20.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "research_teaching",
   "skill_category": "academic",
   "n_postings": 4,
-  "role_postings": 206,
+  "role_postings": 211,
   "pct_role_postings": 1.9,
-  "avg_age_days": 27.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 28.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 3,
-  "role_postings": 206,
-  "pct_role_postings": 1.5,
-  "avg_age_days": 11.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 211,
+  "pct_role_postings": 1.4,
+  "avg_age_days": 12.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "orthopedics & trauma",
   "skill": "ultrasound",
   "skill_category": "procedures",
   "n_postings": 2,
-  "role_postings": 206,
-  "pct_role_postings": 1.0,
-  "avg_age_days": 27.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 211,
+  "pct_role_postings": 0.9,
+  "avg_age_days": 28.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pathology & lab",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 80,
+  "n_postings": 79,
   "role_postings": 108,
-  "pct_role_postings": 74.1,
-  "avg_age_days": 72.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "pct_role_postings": 73.1,
+  "avg_age_days": 70.1,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pathology & lab",
@@ -1106,8 +1116,8 @@
   "n_postings": 19,
   "role_postings": 108,
   "pct_role_postings": 17.6,
-  "avg_age_days": 97.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 98.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pathology & lab",
@@ -1116,307 +1126,297 @@
   "n_postings": 2,
   "role_postings": 108,
   "pct_role_postings": 1.9,
-  "avg_age_days": 16.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 17.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pediatrics",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 117,
-  "role_postings": 143,
-  "pct_role_postings": 81.8,
-  "avg_age_days": 55.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 116,
+  "role_postings": 142,
+  "pct_role_postings": 81.7,
+  "avg_age_days": 56.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pediatrics",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 35,
-  "role_postings": 143,
-  "pct_role_postings": 24.5,
-  "avg_age_days": 40.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 34,
+  "role_postings": 142,
+  "pct_role_postings": 23.9,
+  "avg_age_days": 42.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pediatrics",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 13,
-  "role_postings": 143,
-  "pct_role_postings": 9.1,
-  "avg_age_days": 12.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 142,
+  "pct_role_postings": 9.2,
+  "avg_age_days": 13.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pediatrics",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 5,
-  "role_postings": 143,
+  "role_postings": 142,
   "pct_role_postings": 3.5,
-  "avg_age_days": 22.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 23.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pediatrics",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
   "n_postings": 4,
-  "role_postings": 143,
+  "role_postings": 142,
   "pct_role_postings": 2.8,
-  "avg_age_days": 134.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 135.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pediatrics",
   "skill": "cardiology",
   "skill_category": "subspecialty",
   "n_postings": 2,
-  "role_postings": 143,
+  "role_postings": 142,
   "pct_role_postings": 1.4,
-  "avg_age_days": 3.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 4.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "pediatrics",
   "skill": "oncology",
   "skill_category": "subspecialty",
   "n_postings": 2,
-  "role_postings": 143,
+  "role_postings": 142,
   "pct_role_postings": 1.4,
-  "avg_age_days": 16.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 17.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 342,
-  "role_postings": 421,
-  "pct_role_postings": 81.2,
-  "avg_age_days": 74.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 330,
+  "role_postings": 416,
+  "pct_role_postings": 79.3,
+  "avg_age_days": 73.8,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 136,
-  "role_postings": 421,
-  "pct_role_postings": 32.3,
-  "avg_age_days": 50.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 137,
+  "role_postings": 416,
+  "pct_role_postings": 32.9,
+  "avg_age_days": 51.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
-  "n_postings": 14,
-  "role_postings": 421,
-  "pct_role_postings": 3.3,
-  "avg_age_days": 91.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 15,
+  "role_postings": 416,
+  "pct_role_postings": 3.6,
+  "avg_age_days": 91.2,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 11,
-  "role_postings": 421,
+  "role_postings": 416,
   "pct_role_postings": 2.6,
-  "avg_age_days": 10.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 11.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
-  "n_postings": 8,
-  "role_postings": 421,
-  "pct_role_postings": 1.9,
-  "avg_age_days": 20.2,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 9,
+  "role_postings": 416,
+  "pct_role_postings": 2.2,
+  "avg_age_days": 19.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "research_teaching",
   "skill_category": "academic",
   "n_postings": 5,
-  "role_postings": 421,
+  "role_postings": 416,
   "pct_role_postings": 1.2,
-  "avg_age_days": 27.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 28.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "geriatrics",
   "skill_category": "clinical_qual",
   "n_postings": 4,
-  "role_postings": 421,
+  "role_postings": 416,
   "pct_role_postings": 1.0,
-  "avg_age_days": 33.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 34.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
   "n_postings": 3,
-  "role_postings": 421,
+  "role_postings": 416,
   "pct_role_postings": 0.7,
-  "avg_age_days": 11.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 12.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "cardiology",
   "skill_category": "subspecialty",
   "n_postings": 3,
-  "role_postings": 421,
+  "role_postings": 416,
   "pct_role_postings": 0.7,
-  "avg_age_days": 29.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 30.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "psychiatry",
   "skill": "telemedicine_remote",
   "skill_category": "work_model",
   "n_postings": 2,
-  "role_postings": 421,
+  "role_postings": 416,
   "pct_role_postings": 0.5,
-  "avg_age_days": 16.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 17.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 246,
-  "role_postings": 304,
-  "pct_role_postings": 80.9,
-  "avg_age_days": 36.8,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 240,
+  "role_postings": 300,
+  "pct_role_postings": 80.0,
+  "avg_age_days": 35.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "part_time",
   "skill_category": "work_model",
   "n_postings": 108,
-  "role_postings": 304,
-  "pct_role_postings": 35.5,
-  "avg_age_days": 39.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 300,
+  "pct_role_postings": 36.0,
+  "avg_age_days": 40.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "outpatient_mvz",
   "skill_category": "setting",
   "n_postings": 10,
-  "role_postings": 304,
+  "role_postings": 300,
   "pct_role_postings": 3.3,
-  "avg_age_days": 17.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 18.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
   "n_postings": 8,
-  "role_postings": 304,
-  "pct_role_postings": 2.6,
-  "avg_age_days": 72.6,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 300,
+  "pct_role_postings": 2.7,
+  "avg_age_days": 73.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 5,
-  "role_postings": 304,
-  "pct_role_postings": 1.6,
-  "avg_age_days": 13.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 300,
+  "pct_role_postings": 1.7,
+  "avg_age_days": 14.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "research_teaching",
   "skill_category": "academic",
   "n_postings": 3,
-  "role_postings": 304,
+  "role_postings": 300,
   "pct_role_postings": 1.0,
-  "avg_age_days": 2.7,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 3.7,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "full_residency_accreditation",
   "skill_category": "academic",
   "n_postings": 3,
-  "role_postings": 304,
+  "role_postings": 300,
   "pct_role_postings": 1.0,
-  "avg_age_days": 9.3,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 10.3,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "radiology & nuclear",
   "skill": "german_c1_fsp",
   "skill_category": "credentials",
   "n_postings": 2,
-  "role_postings": 304,
+  "role_postings": 300,
   "pct_role_postings": 0.7,
-  "avg_age_days": 4.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "avg_age_days": 5.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "urology & ent",
   "skill": "permanent",
   "skill_category": "work_model",
-  "n_postings": 33,
-  "role_postings": 47,
-  "pct_role_postings": 70.2,
-  "avg_age_days": 71.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 34,
+  "role_postings": 48,
+  "pct_role_postings": 70.8,
+  "avg_age_days": 70.3,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "urology & ent",
   "skill": "part_time",
   "skill_category": "work_model",
-  "n_postings": 16,
-  "role_postings": 47,
-  "pct_role_postings": 34.0,
-  "avg_age_days": 34.4,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "n_postings": 17,
+  "role_postings": 48,
+  "pct_role_postings": 35.4,
+  "avg_age_days": 33.4,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "urology & ent",
   "skill": "night_weekend_shifts",
   "skill_category": "work_model",
   "n_postings": 4,
-  "role_postings": 47,
-  "pct_role_postings": 8.5,
-  "avg_age_days": 22.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
- },
- {
-  "role_family": "urology & ent",
-  "skill": "outpatient_mvz",
-  "skill_category": "setting",
-  "n_postings": 2,
-  "role_postings": 47,
-  "pct_role_postings": 4.3,
-  "avg_age_days": 14.0,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 48,
+  "pct_role_postings": 8.3,
+  "avg_age_days": 23.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
   "role_family": "urology & ent",
   "skill": "approbation_fmh",
   "skill_category": "credentials",
   "n_postings": 2,
-  "role_postings": 47,
-  "pct_role_postings": 4.3,
-  "avg_age_days": 23.5,
-  "snapshot_date": "2026-12-16T00:00:00.000"
+  "role_postings": 48,
+  "pct_role_postings": 4.2,
+  "avg_age_days": 24.5,
+  "snapshot_date": "2026-12-17T00:00:00.000"
  }
 ]
