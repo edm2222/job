@@ -11,7 +11,7 @@
   "career_url": "https://www.hug.ch/emploi",
   "connector": "smartrecruiters",
   "connector_id": "HUG",
-  "live_postings": 43
+  "live_postings": 45
  },
  {
   "id": "chuv-lausanne",
@@ -206,7 +206,7 @@
   "type": "university_hospital",
   "career_url": "https://karriere.charite.de/",
   "connector": "via_ba",
-  "live_postings": 3
+  "live_postings": 2
  },
  {
   "id": "lmu-munich",
