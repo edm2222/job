@@ -11,7 +11,7 @@
   "career_url": "https://www.hug.ch/emploi",
   "connector": "smartrecruiters",
   "connector_id": "HUG",
-  "live_postings": 45
+  "live_postings": 44
  },
  {
   "id": "chuv-lausanne",
@@ -24,7 +24,7 @@
   "type": "university_hospital",
   "career_url": "https://chuv.prospective.ch/?lang=fr",
   "connector": "via_jobroom",
-  "live_postings": 4
+  "live_postings": 0
  },
  {
   "id": "hvs-valais",
@@ -102,7 +102,7 @@
   "type": "hospital",
   "career_url": "https://www.hopitalrivierachablais.ch/emplois",
   "connector": "via_jobroom",
-  "live_postings": 4
+  "live_postings": 3
  },
  {
   "id": "latour-geneva",
@@ -154,7 +154,7 @@
   "type": "university_hospital",
   "career_url": "https://jobs.unispital-basel.ch/",
   "connector": "via_jobroom",
-  "live_postings": 5
+  "live_postings": 4
  },
  {
   "id": "luks-luzern",
@@ -167,7 +167,7 @@
   "type": "hospital",
   "career_url": "https://jobs.luks.ch/",
   "connector": "via_jobroom",
-  "live_postings": 6
+  "live_postings": 5
  },
  {
   "id": "eoc-ticino",
@@ -180,7 +180,7 @@
   "type": "hospital",
   "career_url": "https://www.eoc.ch/Lavorare-in-EOC.html",
   "connector": "via_jobroom",
-  "live_postings": 2
+  "live_postings": 0
  },
  {
   "id": "hirslanden-ch",
