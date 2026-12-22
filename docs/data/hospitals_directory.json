@@ -11,7 +11,7 @@
   "career_url": "https://www.hug.ch/emploi",
   "connector": "smartrecruiters",
   "connector_id": "HUG",
-  "live_postings": 42
+  "live_postings": 43
  },
  {
   "id": "chuv-lausanne",
@@ -76,7 +76,7 @@
   "type": "hospital",
   "career_url": "https://h-ju.prospective.ch/?lang=fr",
   "connector": "via_jobroom",
-  "live_postings": 3
+  "live_postings": 2
  },
  {
   "id": "ehc-morges",
