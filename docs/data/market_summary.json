@@ -1,17 +1,17 @@
 [
  {
-  "snapshot_date": "2026-12-23T00:00:00.000",
-  "live_postings": 3877,
-  "employers": 857,
-  "avg_age_days": 54.0,
-  "median_age_days": 20.0,
-  "pct_over_7d": 74.9,
-  "pct_over_30d": 36.3,
-  "pct_over_60d": 25.6,
-  "pct_over_90d": 17.9,
+  "snapshot_date": "2026-12-24T00:00:00.000",
+  "live_postings": 3864,
+  "employers": 856,
+  "avg_age_days": 55.0,
+  "median_age_days": 21.0,
+  "pct_over_7d": 75.1,
+  "pct_over_30d": 37.7,
+  "pct_over_60d": 25.9,
+  "pct_over_90d": 18.3,
   "pct_agency": 5.5,
-  "pct_french": 2.9,
-  "pct_part_time": 31.3,
+  "pct_french": 2.8,
+  "pct_part_time": 31.0,
   "romandie_postings": 90
  }
 ]

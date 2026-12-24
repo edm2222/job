@@ -11,7 +11,7 @@
   "career_url": "https://www.hug.ch/emploi",
   "connector": "smartrecruiters",
   "connector_id": "HUG",
-  "live_postings": 45
+  "live_postings": 46
  },
  {
   "id": "chuv-lausanne",
@@ -24,7 +24,7 @@
   "type": "university_hospital",
   "career_url": "https://chuv.prospective.ch/?lang=fr",
   "connector": "via_jobroom",
-  "live_postings": 0
+  "live_postings": 4
  },
  {
   "id": "hvs-valais",
@@ -63,7 +63,7 @@
   "type": "hospital",
   "career_url": "https://rhne.prospective.ch/?lang=fr",
   "connector": "via_jobroom",
-  "live_postings": 7
+  "live_postings": 5
  },
  {
   "id": "hju-jura",
@@ -76,7 +76,7 @@
   "type": "hospital",
   "career_url": "https://h-ju.prospective.ch/?lang=fr",
   "connector": "via_jobroom",
-  "live_postings": 2
+  "live_postings": 1
  },
  {
   "id": "ehc-morges",
@@ -167,7 +167,7 @@
   "type": "hospital",
   "career_url": "https://jobs.luks.ch/",
   "connector": "via_jobroom",
-  "live_postings": 5
+  "live_postings": 6
  },
  {
   "id": "eoc-ticino",
