@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-24",
- "live_postings": 3864,
- "employers": 856,
- "avg_age_days": 55.0,
- "median_age_days": 21.0,
- "pct_over_60d": 25.9,
- "romandie_postings": 90,
+ "updated": "2026-12-25",
+ "live_postings": 3851,
+ "employers": 853,
+ "avg_age_days": 55.8,
+ "median_age_days": 22.0,
+ "pct_over_60d": 26.0,
+ "romandie_postings": 89,
  "quarantined": 7,
  "quarantine_rate": 0.0018,
- "postings_published": 3864,
- "excluded_total": 1395,
+ "postings_published": 3851,
+ "excluded_total": 1368,
  "excluded_breakdown": {
-  "older than 365d": 336,
+  "older than 365d": 326,
   "veterinary (excluded)": 4,
   "dental (excluded)": 17,
-  "non-physician role": 358,
-  "not a physician title": 618,
-  "invalid": 62
+  "non-physician role": 351,
+  "not a physician title": 609,
+  "invalid": 61
  }
 }

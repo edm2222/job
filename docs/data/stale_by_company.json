@@ -3,480 +3,480 @@
   "company": "Gemeinnützige Gesellschaft der Franziskanerinnen zu Olpe mbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 281.0,
-  "oldest_days": 338,
+  "avg_age_days": 282.0,
+  "oldest_days": 339,
   "pct_over_60d": 100.0
  },
  {
   "company": "Ober Scharrer Gruppe GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 267.0,
-  "oldest_days": 323,
+  "avg_age_days": 268.0,
+  "oldest_days": 324,
   "pct_over_60d": 100.0
  },
  {
   "company": "Asklepios Klinik Weißenfels GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 226.0,
-  "oldest_days": 226,
+  "avg_age_days": 227.0,
+  "oldest_days": 227,
   "pct_over_60d": 100.0
  },
  {
   "company": "DOCWISE - das Medizinernetzwerk",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 218.0,
-  "oldest_days": 218,
+  "avg_age_days": 219.0,
+  "oldest_days": 219,
   "pct_over_60d": 100.0
  },
  {
   "company": "Kurbetriebsgesellschaft Bad Zwischenahn mbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 209.8,
-  "oldest_days": 260,
+  "avg_age_days": 210.8,
+  "oldest_days": 261,
   "pct_over_60d": 75.0
  },
  {
   "company": "Klinikum Hochrhein GmbH",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 207.6,
-  "oldest_days": 219,
+  "avg_age_days": 208.6,
+  "oldest_days": 220,
   "pct_over_60d": 100.0
  },
  {
   "company": "Boardlink Healthcare GmbH",
   "is_agency": false,
   "n_postings": 7,
-  "avg_age_days": 201.4,
-  "oldest_days": 303,
+  "avg_age_days": 202.4,
+  "oldest_days": 304,
   "pct_over_60d": 100.0
  },
  {
   "company": "RKH Regionale Kliniken Holding und Services GmbH",
   "is_agency": false,
   "n_postings": 6,
-  "avg_age_days": 198.3,
-  "oldest_days": 267,
+  "avg_age_days": 199.3,
+  "oldest_days": 268,
   "pct_over_60d": 83.3
  },
  {
   "company": "MVZ am Helios Klinikum EvB GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 197.7,
-  "oldest_days": 218,
+  "avg_age_days": 198.7,
+  "oldest_days": 219,
   "pct_over_60d": 100.0
+ },
+ {
+  "company": "AGAPLESION EV. KLINIKUM SCHAUMBURG gGmbH",
+  "is_agency": false,
+  "n_postings": 4,
+  "avg_age_days": 198.0,
+  "oldest_days": 353,
+  "pct_over_60d": 75.0
  },
  {
   "company": "Alexianer Krefeld GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 195.3,
-  "oldest_days": 196,
+  "avg_age_days": 196.3,
+  "oldest_days": 197,
   "pct_over_60d": 100.0
  },
  {
   "company": "MVZ Rheinarzt GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 194.0,
-  "oldest_days": 275,
+  "avg_age_days": 195.0,
+  "oldest_days": 276,
   "pct_over_60d": 66.7
  },
  {
   "company": "Klinikum Bremerhaven Reinkenheide gGmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 192.0,
-  "oldest_days": 290,
+  "avg_age_days": 193.0,
+  "oldest_days": 291,
   "pct_over_60d": 75.0
- },
- {
-  "company": "FFD Fachkräfte für Deutschland e.V.",
-  "is_agency": false,
-  "n_postings": 267,
-  "avg_age_days": 179.8,
-  "oldest_days": 352,
-  "pct_over_60d": 79.0
  },
  {
   "company": "Helios Klinik Leisnig GmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 178.0,
-  "oldest_days": 351,
+  "avg_age_days": 179.0,
+  "oldest_days": 352,
   "pct_over_60d": 75.0
+ },
+ {
+  "company": "FFD Fachkräfte für Deutschland e.V.",
+  "is_agency": false,
+  "n_postings": 272,
+  "avg_age_days": 176.6,
+  "oldest_days": 353,
+  "pct_over_60d": 77.6
  },
  {
   "company": "Klinikum d.Stadt Ludwigshafen a.Rhein Gemeinnützige GmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 169.5,
-  "oldest_days": 188,
+  "avg_age_days": 170.5,
+  "oldest_days": 189,
   "pct_over_60d": 100.0
  },
  {
   "company": "Kliniken Ostalb",
   "is_agency": false,
   "n_postings": 17,
-  "avg_age_days": 169.1,
-  "oldest_days": 351,
+  "avg_age_days": 170.1,
+  "oldest_days": 352,
   "pct_over_60d": 76.5
  },
  {
   "company": "KLINIK BAVARIA Kreischa / Zscheckwitz",
   "is_agency": false,
   "n_postings": 9,
-  "avg_age_days": 169.1,
-  "oldest_days": 197,
+  "avg_age_days": 170.1,
+  "oldest_days": 198,
   "pct_over_60d": 100.0
  },
  {
   "company": "Universitätsmedizin Rostock",
   "is_agency": false,
   "n_postings": 7,
-  "avg_age_days": 168.7,
-  "oldest_days": 317,
+  "avg_age_days": 169.7,
+  "oldest_days": 318,
   "pct_over_60d": 85.7
  },
  {
   "company": "Rottal-Inn Kliniken Kommunalunternehmen",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 168.3,
-  "oldest_days": 289,
+  "avg_age_days": 169.3,
+  "oldest_days": 290,
   "pct_over_60d": 100.0
  },
  {
   "company": "AGAPLESION DIAKONIE KLINIKEN KASSEL gGmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 167.7,
-  "oldest_days": 230,
+  "avg_age_days": 168.7,
+  "oldest_days": 231,
   "pct_over_60d": 100.0
  },
  {
   "company": "Asklepios Westklinikum Hamburg GmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 165.8,
-  "oldest_days": 226,
+  "avg_age_days": 166.8,
+  "oldest_days": 227,
   "pct_over_60d": 75.0
  },
  {
   "company": "Rachensperger R Recruiting & Vermittlung e.U.",
   "is_agency": true,
   "n_postings": 5,
-  "avg_age_days": 164.6,
-  "oldest_days": 316,
+  "avg_age_days": 165.6,
+  "oldest_days": 317,
   "pct_over_60d": 80.0
  },
  {
   "company": "Helios Klinikum Bonn Rhein- Sieg GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 162.0,
-  "oldest_days": 324,
+  "avg_age_days": 163.0,
+  "oldest_days": 325,
   "pct_over_60d": 66.7
  },
  {
   "company": "Krankenhäuser Landkreis Freudenstadt gGmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 160.0,
-  "oldest_days": 259,
+  "avg_age_days": 161.0,
+  "oldest_days": 260,
   "pct_over_60d": 100.0
- },
- {
-  "company": "AGAPLESION EV. KLINIKUM SCHAUMBURG gGmbH",
-  "is_agency": false,
-  "n_postings": 5,
-  "avg_age_days": 158.0,
-  "oldest_days": 352,
-  "pct_over_60d": 60.0
  },
  {
   "company": "Healthcare Personalmanagement GmbH",
   "is_agency": false,
   "n_postings": 8,
-  "avg_age_days": 155.5,
-  "oldest_days": 364,
+  "avg_age_days": 156.5,
+  "oldest_days": 365,
   "pct_over_60d": 87.5
  },
  {
   "company": "Helios AMAGS GmbH",
   "is_agency": false,
   "n_postings": 15,
-  "avg_age_days": 153.4,
-  "oldest_days": 288,
+  "avg_age_days": 154.4,
+  "oldest_days": 289,
   "pct_over_60d": 80.0
  },
  {
   "company": "SRH Klinikum Burgenlandkreis GmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 152.5,
-  "oldest_days": 240,
+  "avg_age_days": 153.5,
+  "oldest_days": 241,
   "pct_over_60d": 75.0
  },
  {
   "company": "Asklepios Kliniken Hamburg GmbH ASK St. Georg Personalabteilung",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 152.0,
-  "oldest_days": 226,
+  "avg_age_days": 153.0,
+  "oldest_days": 227,
   "pct_over_60d": 75.0
  },
  {
   "company": "Helios Klinikum Berlin-Buch GmbH",
   "is_agency": false,
   "n_postings": 6,
-  "avg_age_days": 151.2,
-  "oldest_days": 295,
+  "avg_age_days": 152.2,
+  "oldest_days": 296,
   "pct_over_60d": 66.7
  },
  {
   "company": "Asklepios Südpfalzkliniken GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 150.0,
-  "oldest_days": 226,
+  "avg_age_days": 151.0,
+  "oldest_days": 227,
   "pct_over_60d": 100.0
  },
  {
   "company": "Berufsgenossenschaftliches Universitäts- klinikum Bergmannsheil gGmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 148.8,
-  "oldest_days": 198,
+  "avg_age_days": 149.8,
+  "oldest_days": 199,
   "pct_over_60d": 100.0
  },
  {
   "company": "Klinikum Frankfurt (Oder) GmbH",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 144.8,
-  "oldest_days": 295,
+  "avg_age_days": 145.8,
+  "oldest_days": 296,
   "pct_over_60d": 80.0
  },
  {
   "company": "Paracelsus-Kliniken Deutsch- land GmbH & Co.KGaA Klinik Adorf / Schöneck",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 144.7,
-  "oldest_days": 150,
+  "avg_age_days": 145.7,
+  "oldest_days": 151,
   "pct_over_60d": 100.0
  },
  {
   "company": "SRH",
   "is_agency": false,
   "n_postings": 6,
-  "avg_age_days": 144.2,
-  "oldest_days": 350,
+  "avg_age_days": 145.2,
+  "oldest_days": 351,
   "pct_over_60d": 50.0
  },
  {
   "company": "Siloah St. Trudpert Klinikum",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 137.3,
-  "oldest_days": 317,
+  "avg_age_days": 138.3,
+  "oldest_days": 318,
   "pct_over_60d": 66.7
  },
  {
   "company": "Romedico GmbH",
   "is_agency": false,
   "n_postings": 13,
-  "avg_age_days": 137.0,
-  "oldest_days": 324,
+  "avg_age_days": 138.0,
+  "oldest_days": 325,
   "pct_over_60d": 69.2
- },
- {
-  "company": "Helios Vogtland-Klinikum Plauen GmbH",
-  "is_agency": false,
-  "n_postings": 14,
-  "avg_age_days": 135.9,
-  "oldest_days": 349,
-  "pct_over_60d": 42.9
  },
  {
   "company": "St. Vinzenz gGmbH Fulda",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 135.0,
-  "oldest_days": 135,
+  "avg_age_days": 136.0,
+  "oldest_days": 136,
   "pct_over_60d": 100.0
  },
  {
   "company": "Tina Przybylski",
   "is_agency": false,
   "n_postings": 12,
-  "avg_age_days": 133.8,
-  "oldest_days": 328,
+  "avg_age_days": 134.8,
+  "oldest_days": 329,
   "pct_over_60d": 58.3
  },
  {
   "company": "Helios Park-Klinkum Leipzig GmbH",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 131.6,
-  "oldest_days": 337,
+  "avg_age_days": 132.6,
+  "oldest_days": 338,
   "pct_over_60d": 40.0
  },
  {
   "company": "Helios Klinikum Emil von Behring GmbH",
   "is_agency": false,
   "n_postings": 7,
-  "avg_age_days": 130.7,
-  "oldest_days": 331,
+  "avg_age_days": 131.7,
+  "oldest_days": 332,
   "pct_over_60d": 42.9
  },
  {
   "company": "Universitätsklinikum Hamburg-Eppendorf GB Personal, Recht & Organisation",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 130.3,
-  "oldest_days": 357,
+  "avg_age_days": 131.3,
+  "oldest_days": 358,
   "pct_over_60d": 33.3
  },
  {
   "company": "Asklepios Fachkliniken Brandenburg GmbH",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 129.4,
-  "oldest_days": 226,
+  "avg_age_days": 130.4,
+  "oldest_days": 227,
   "pct_over_60d": 60.0
  },
  {
   "company": "SRH Poliklinik Gera GmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 129.2,
-  "oldest_days": 226,
+  "avg_age_days": 130.2,
+  "oldest_days": 227,
   "pct_over_60d": 75.0
+ },
+ {
+  "company": "Helios Vogtland-Klinikum Plauen GmbH",
+  "is_agency": false,
+  "n_postings": 15,
+  "avg_age_days": 130.1,
+  "oldest_days": 350,
+  "pct_over_60d": 40.0
  },
  {
   "company": "Klinikum Dahme-Spreewald GmbH",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 127.8,
-  "oldest_days": 248,
+  "avg_age_days": 128.8,
+  "oldest_days": 249,
   "pct_over_60d": 40.0
  },
  {
   "company": "Universitätsklinikum der Martin-Luther-Universität",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 127.2,
-  "oldest_days": 216,
+  "avg_age_days": 128.2,
+  "oldest_days": 217,
   "pct_over_60d": 80.0
  },
  {
   "company": "AGAPLESION DIAKONIEKLINIKUM HAMBURG gGmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 125.3,
-  "oldest_days": 183,
+  "avg_age_days": 126.3,
+  "oldest_days": 184,
   "pct_over_60d": 66.7
  },
  {
   "company": "Klinikum Bayreuth GmbH",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 123.7,
-  "oldest_days": 261,
+  "avg_age_days": 124.7,
+  "oldest_days": 262,
   "pct_over_60d": 66.7
  },
  {
   "company": "Oberberg GmbH Ost",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 122.0,
-  "oldest_days": 219,
+  "avg_age_days": 123.0,
+  "oldest_days": 220,
   "pct_over_60d": 75.0
  },
  {
   "company": "Universitätsklinikum Aachen",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 119.5,
-  "oldest_days": 353,
+  "avg_age_days": 120.5,
+  "oldest_days": 354,
   "pct_over_60d": 50.0
  },
  {
   "company": "Bezirkskliniken Mittelfranken",
   "is_agency": false,
   "n_postings": 8,
-  "avg_age_days": 118.2,
-  "oldest_days": 296,
+  "avg_age_days": 119.2,
+  "oldest_days": 297,
   "pct_over_60d": 50.0
  },
  {
   "company": "Kreiskliniken Reutlingen gGmbH",
   "is_agency": false,
   "n_postings": 7,
-  "avg_age_days": 116.3,
-  "oldest_days": 128,
+  "avg_age_days": 117.3,
+  "oldest_days": 129,
   "pct_over_60d": 85.7
  },
  {
   "company": "Kliniken Südostbayern AG",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 115.3,
-  "oldest_days": 318,
+  "avg_age_days": 116.3,
+  "oldest_days": 319,
   "pct_over_60d": 33.3
  },
  {
   "company": "karriere@ze:roPRAXEN",
   "is_agency": false,
   "n_postings": 8,
-  "avg_age_days": 114.4,
-  "oldest_days": 294,
+  "avg_age_days": 115.4,
+  "oldest_days": 295,
   "pct_over_60d": 37.5
  },
  {
   "company": "Helios Kliniken Mansfeld- Südharz GmbH",
   "is_agency": false,
   "n_postings": 8,
-  "avg_age_days": 111.8,
-  "oldest_days": 335,
+  "avg_age_days": 112.8,
+  "oldest_days": 336,
   "pct_over_60d": 50.0
  },
  {
   "company": "Streit GmbH",
   "is_agency": false,
   "n_postings": 4,
-  "avg_age_days": 106.8,
-  "oldest_days": 337,
+  "avg_age_days": 107.8,
+  "oldest_days": 338,
   "pct_over_60d": 25.0
  },
  {
   "company": "Sozialstiftung Bamberg",
   "is_agency": false,
   "n_postings": 3,
-  "avg_age_days": 103.3,
-  "oldest_days": 141,
+  "avg_age_days": 104.3,
+  "oldest_days": 142,
   "pct_over_60d": 66.7
  },
  {
   "company": "Healthbridge GmbH Professional Recruiting",
   "is_agency": true,
   "n_postings": 25,
-  "avg_age_days": 102.4,
-  "oldest_days": 342,
+  "avg_age_days": 103.4,
+  "oldest_days": 343,
   "pct_over_60d": 60.0
  },
  {
   "company": "Ortenau Klinikum",
   "is_agency": false,
   "n_postings": 6,
-  "avg_age_days": 102.3,
-  "oldest_days": 135,
+  "avg_age_days": 103.3,
+  "oldest_days": 136,
   "pct_over_60d": 66.7
  }
 ]

@@ -11,7 +11,7 @@
   "career_url": "https://www.hug.ch/emploi",
   "connector": "smartrecruiters",
   "connector_id": "HUG",
-  "live_postings": 46
+  "live_postings": 44
  },
  {
   "id": "chuv-lausanne",
@@ -167,7 +167,7 @@
   "type": "hospital",
   "career_url": "https://jobs.luks.ch/",
   "connector": "via_jobroom",
-  "live_postings": 6
+  "live_postings": 7
  },
  {
   "id": "eoc-ticino",
@@ -180,7 +180,7 @@
   "type": "hospital",
   "career_url": "https://www.eoc.ch/Lavorare-in-EOC.html",
   "connector": "via_jobroom",
-  "live_postings": 0
+  "live_postings": 2
  },
  {
   "id": "hirslanden-ch",
@@ -206,7 +206,7 @@
   "type": "university_hospital",
   "career_url": "https://karriere.charite.de/",
   "connector": "via_ba",
-  "live_postings": 1
+  "live_postings": 2
  },
  {
   "id": "lmu-munich",
