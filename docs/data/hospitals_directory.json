@@ -11,7 +11,7 @@
   "career_url": "https://www.hug.ch/emploi",
   "connector": "smartrecruiters",
   "connector_id": "HUG",
-  "live_postings": 44
+  "live_postings": 42
  },
  {
   "id": "chuv-lausanne",
@@ -154,7 +154,7 @@
   "type": "university_hospital",
   "career_url": "https://jobs.unispital-basel.ch/",
   "connector": "via_jobroom",
-  "live_postings": 3
+  "live_postings": 1
  },
  {
   "id": "luks-luzern",
@@ -206,7 +206,7 @@
   "type": "university_hospital",
   "career_url": "https://karriere.charite.de/",
   "connector": "via_ba",
-  "live_postings": 2
+  "live_postings": 1
  },
  {
   "id": "lmu-munich",
@@ -271,6 +271,6 @@
   "type": "hospital",
   "career_url": "https://www.sana.de/karriere",
   "connector": "via_ba",
-  "live_postings": 3
+  "live_postings": 2
  }
 ]
