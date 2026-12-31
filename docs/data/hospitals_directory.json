@@ -128,7 +128,7 @@
   "type": "university_hospital",
   "career_url": "https://www.usz.ch/jobs/offene-stellen/",
   "connector": "via_jobroom",
-  "live_postings": 9
+  "live_postings": 0
  },
  {
   "id": "insel-bern",
@@ -154,7 +154,7 @@
   "type": "university_hospital",
   "career_url": "https://jobs.unispital-basel.ch/",
   "connector": "via_jobroom",
-  "live_postings": 3
+  "live_postings": 0
  },
  {
   "id": "luks-luzern",
