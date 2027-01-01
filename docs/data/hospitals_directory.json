@@ -11,7 +11,7 @@
   "career_url": "https://www.hug.ch/emploi",
   "connector": "smartrecruiters",
   "connector_id": "HUG",
-  "live_postings": 40
+  "live_postings": 37
  },
  {
   "id": "chuv-lausanne",
@@ -63,7 +63,7 @@
   "type": "hospital",
   "career_url": "https://rhne.prospective.ch/?lang=fr",
   "connector": "via_jobroom",
-  "live_postings": 4
+  "live_postings": 3
  },
  {
   "id": "hju-jura",
@@ -258,7 +258,7 @@
   "type": "hospital",
   "career_url": "https://www.asklepios.com/konzern/karriere/",
   "connector": "via_ba",
-  "live_postings": 19
+  "live_postings": 17
  },
  {
   "id": "sana-de",

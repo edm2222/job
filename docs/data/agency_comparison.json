@@ -1,18 +1,18 @@
 [
  {
   "poster_type": "Direct hospital / clinic",
-  "n_postings": 3473,
-  "pct": 94.6,
+  "n_postings": 3420,
+  "pct": 94.7,
   "avg_age_days": 61.9,
-  "median_age_days": 22.0,
-  "pct_over_60d": 28.9
+  "median_age_days": 22.5,
+  "pct_over_60d": 28.7
  },
  {
   "poster_type": "Recruitment agency",
-  "n_postings": 198,
-  "pct": 5.4,
-  "avg_age_days": 55.8,
-  "median_age_days": 28.0,
-  "pct_over_60d": 29.8
+  "n_postings": 192,
+  "pct": 5.3,
+  "avg_age_days": 58.1,
+  "median_age_days": 29.0,
+  "pct_over_60d": 31.2
  }
 ]
