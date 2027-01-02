@@ -24,7 +24,7 @@
   "type": "university_hospital",
   "career_url": "https://chuv.prospective.ch/?lang=fr",
   "connector": "via_jobroom",
-  "live_postings": 3
+  "live_postings": 2
  },
  {
   "id": "hvs-valais",
@@ -167,7 +167,7 @@
   "type": "hospital",
   "career_url": "https://jobs.luks.ch/",
   "connector": "via_jobroom",
-  "live_postings": 0
+  "live_postings": 7
  },
  {
   "id": "eoc-ticino",
